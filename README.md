@@ -5,24 +5,26 @@
 
 [![Apify Store Publisher](https://img.shields.io/badge/Apify_Store-devpulse__labs-00A854?style=flat-square)](https://apify.com/devpulse_labs)
 [![MCP Compatible](https://img.shields.io/badge/Protocol-MCP_JSON--RPC_2.0-2563EB?style=flat-square)](https://modelcontextprotocol.io/)
+[![Gumroad Storefront](https://img.shields.io/badge/Gumroad-DevPulse_Labs-FF90E8?style=flat-square)](https://havsoul.gumroad.com/)
 [![Privacy First](https://img.shields.io/badge/Web_Tools-Zero_Upload-0F766E?style=flat-square)](https://allengoldon.github.io/zeroupload-micro-tools/)
 
 ---
 
-## 1. Apify Actors & Model Context Protocol (MCP) Servers (8 Tools)
+## 1. Apify Actors & Model Context Protocol (MCP) Servers (9 Tools)
 
-Every server below runs both as a **pay-per-event Apify Actor** (free tier available to test) and as a **zero-dependency JSON-RPC 2.0 stdio MCP Server** for **Claude Desktop**, **Cursor**, **Windsurf**, and **n8n**.
+Every server below ships with `glama.json` verification metadata and runs as a **zero-dependency JSON-RPC 2.0 stdio MCP Server** for **Claude Desktop**, **Cursor**, **Windsurf**, and **n8n**. Five are live today as **pay-per-event Apify Actors** (with one-click Hosted Cloud MCP endpoints); four additional open-source MCP servers are ready locally while Apify Store listings are in rollout.
 
-| # | MCP Server & Source | Apify Store (Paid / Free Tier) | Exposed MCP Tools | Official Public Data Sources |
+| # | MCP Server & Source | Apify Store & Hosted MCP | Exposed MCP Tools | Official Public Data Sources |
 | --- | --- | --- | --- | --- |
-| 1 | [**API Changelog & Breaking Monitor**](https://github.com/allengoldon/api-changelog-breaking-monitor) | [Run on Apify Store](https://apify.com/devpulse_labs/api-changelog-breaking-monitor) | `diff_openapi_specs`, `check_api_changelogs` | OpenAPI/Swagger specs, GitHub Releases, RSS/Atom, HTML changelogs |
-| 2 | [**R&D Topic Radar MCP**](https://github.com/allengoldon/rd-topic-radar-mcp) | [Run on Apify Store](https://apify.com/devpulse_labs/rd-topic-radar-mcp) | `search_rd_topic`, `get_source_coverage`, `estimate_ppe_cost` | arXiv Atom API, GitHub Search/Releases, OpenAlex Works API |
-| 3 | [**Global Gov Tender & Procurement Radar**](https://github.com/allengoldon/global-tender-radar-mcp) | [Run on Apify Store](https://apify.com/devpulse_labs/global-tender-radar-mcp) | `search_global_tenders`, `get_tender_brief`, `list_supported_sources` | UK Find a Tender Service (OCDS), World Bank Procurement Notices |
-| 4 | [**AI Site Readiness (`llms.txt`) & SEO Auditor**](https://github.com/allengoldon/ai-site-seo-llms-audit-mcp) | [Run on Apify Store](https://apify.com/devpulse_labs/ai-site-seo-llms-audit-mcp) | `audit_site_readiness`, `check_ai_crawler_policy`, `get_audit_report_markdown` | `/llms.txt`, `/robots.txt`, XML Sitemaps, HTML/JSON-LD, TLS Socket |
-| 5 | [**US Startup Funding (Form D) & 8-K Radar**](https://github.com/allengoldon/us-startup-funding-radar-mcp) | [Run on Apify Store](https://apify.com/devpulse_labs/us-startup-funding-radar-mcp) | `search_us_funding_signals`, `get_funding_radar_brief`, `list_supported_sources` | SEC EDGAR EFTS, Submissions JSON, Form D XML (`sec.gov`) |
-| 6 | [**npm & PyPI Supply Chain & OSV Intel**](https://github.com/allengoldon/package-supply-chain-intel-mcp) | [DevPulse Labs Store](https://apify.com/devpulse_labs) *(source ready; Store publish pending)* | `audit_package_supply_chain`, `get_package_health_brief`, `list_supported_registries` | npm Registry, npm Downloads, PyPI JSON, OSV.dev Vulnerability API |
-| 7 | [**Hacker News & Show HN Signal Radar**](https://github.com/allengoldon/hn-signal-radar-mcp) | [DevPulse Labs Store](https://apify.com/devpulse_labs) *(source ready; Store publish pending)* | `scan_hn_signals`, `get_hn_trend_brief`, `list_hn_sources_and_taxonomy` | Algolia Hacker News Search API v1 (`hn.algolia.com/api/v1`) |
-| 8 | [**OFAC Sanctions & Trade KYB Radar**](https://github.com/allengoldon/ofac-sanctions-kyb-radar-mcp) | [DevPulse Labs Store](https://apify.com/devpulse_labs) *(source ready; Store publish pending)* | `screen_entities`, `generate_compliance_audit_brief`, `list_supported_sources` | US Treasury OFAC SDN & Non-SDN, US Trade.gov Consolidated Screening List |
+| 1 | [**API Changelog & Breaking Monitor**](https://github.com/allengoldon/api-changelog-breaking-monitor) | [Apify Store](https://apify.com/devpulse_labs/api-changelog-breaking-monitor) · [Hosted MCP](https://mcp.apify.com/?actors=devpulse_labs/api-changelog-breaking-monitor) | `diff_openapi_specs`, `check_api_changelogs` | OpenAPI/Swagger specs, GitHub Releases, RSS/Atom, HTML changelogs |
+| 2 | [**R&D Topic Radar MCP**](https://github.com/allengoldon/rd-topic-radar-mcp) | [Apify Store](https://apify.com/devpulse_labs/rd-topic-radar-mcp) · [Hosted MCP](https://mcp.apify.com/?actors=devpulse_labs/rd-topic-radar-mcp) | `search_rd_topic`, `get_source_coverage`, `estimate_ppe_cost` | arXiv Atom API, GitHub Search/Releases, OpenAlex Works API |
+| 3 | [**Global Gov Tender & Procurement Radar**](https://github.com/allengoldon/global-tender-radar-mcp) | [Apify Store](https://apify.com/devpulse_labs/global-tender-radar-mcp) · [Hosted MCP](https://mcp.apify.com/?actors=devpulse_labs/global-tender-radar-mcp) | `search_global_tenders`, `get_tender_brief`, `list_supported_sources` | UK Find a Tender Service (OCDS), World Bank Procurement Notices |
+| 4 | [**AI Site Readiness (`llms.txt`) & SEO Auditor**](https://github.com/allengoldon/ai-site-seo-llms-audit-mcp) | [Apify Store](https://apify.com/devpulse_labs/ai-site-seo-llms-audit-mcp) · [Hosted MCP](https://mcp.apify.com/?actors=devpulse_labs/ai-site-seo-llms-audit-mcp) | `audit_site_readiness`, `check_ai_crawler_policy`, `get_audit_report_markdown` | `/llms.txt`, `/robots.txt`, XML Sitemaps, HTML/JSON-LD, TLS Socket |
+| 5 | [**US Startup Funding (Form D) & 8-K Radar**](https://github.com/allengoldon/us-startup-funding-radar-mcp) | [Apify Store](https://apify.com/devpulse_labs/us-startup-funding-radar-mcp) · [Hosted MCP](https://mcp.apify.com/?actors=devpulse_labs/us-startup-funding-radar-mcp) | `search_us_funding_signals`, `get_funding_radar_brief`, `list_supported_sources` | SEC EDGAR EFTS, Submissions JSON, Form D XML (`sec.gov`) |
+| 6 | [**npm & PyPI Supply Chain & OSV Intel**](https://github.com/allengoldon/package-supply-chain-intel-mcp) | [DevPulse Labs Store](https://apify.com/devpulse_labs) *(Store listing pending; stdio ready)* | `audit_package_supply_chain`, `get_package_health_brief`, `list_supported_registries` | npm Registry, npm Downloads, PyPI JSON, OSV.dev Vulnerability API |
+| 7 | [**Hacker News & Show HN Signal Radar**](https://github.com/allengoldon/hn-signal-radar-mcp) | [DevPulse Labs Store](https://apify.com/devpulse_labs) *(Store listing pending; stdio ready)* | `scan_hn_signals`, `get_hn_trend_brief`, `list_hn_sources_and_taxonomy` | Algolia Hacker News Search API v1 (`hn.algolia.com/api/v1`) |
+| 8 | [**OFAC Sanctions & Trade KYB Radar**](https://github.com/allengoldon/ofac-sanctions-kyb-radar-mcp) | [DevPulse Labs Store](https://apify.com/devpulse_labs) *(Store listing pending; stdio ready)* | `screen_entities`, `generate_compliance_audit_brief`, `list_supported_sources` | US Treasury OFAC SDN & Non-SDN, US Trade.gov Consolidated Screening List |
+| 9 | [**Domain TLS/SSL, DoH DNS & Security Headers Radar**](https://github.com/allengoldon/domain-tls-dns-security-mcp) | [DevPulse Labs Store](https://apify.com/devpulse_labs) *(Store listing pending; stdio ready)* | `audit_domains`, `generate_security_posture_brief`, `list_security_checks` | Direct SNI TLS Sockets, Cloudflare/Google DoH (`SPF`/`DMARC`/`DKIM`/`BIMI`/`CAA`), HTTPS Security Headers |
 
 ---
 
@@ -30,7 +32,7 @@ Every server below runs both as a **pay-per-event Apify Actor** (free tier avail
 
 ### Option A — Hosted Cloud MCP via Apify (Zero Local Python Setup)
 
-Add any of the 5 live Apify Store Actors directly in **Claude Desktop** (`claude_desktop_config.json`) or **Cursor** (`.cursor/mcp.json`) using Apify's official MCP bridge with your Apify API token:
+Connect any of the 5 live Apify Store Actors directly in **Claude Desktop** (`claude_desktop_config.json`) or **Cursor** (`.cursor/mcp.json`) using Apify's official MCP bridge (`https://mcp.apify.com`) with your Apify API token:
 
 ```json
 {
@@ -51,7 +53,7 @@ Add any of the 5 live Apify Store Actors directly in **Claude Desktop** (`claude
 }
 ```
 
-### Option B — Local Zero-Dependency Stdio MCP (All 8 Servers, No API Keys Required)
+### Option B — Local Zero-Dependency Stdio MCP (All 9 Servers, No API Keys Required)
 
 Clone any repository and wire it directly into `claude_desktop_config.json` or `.cursor/mcp.json` using Python 3 standard library only:
 
@@ -97,6 +99,11 @@ Clone any repository and wire it directly into `claude_desktop_config.json` or `
       "command": "python3",
       "args": ["-B", "-m", "src.main", "--mcp"],
       "cwd": "/path/to/ofac-sanctions-kyb-radar-mcp"
+    },
+    "domain-tls-dns-security": {
+      "command": "python3",
+      "args": ["-B", "-m", "src.main", "--mcp"],
+      "cwd": "/path/to/domain-tls-dns-security-mcp"
     }
   }
 }
@@ -104,12 +111,14 @@ Clone any repository and wire it directly into `claude_desktop_config.json` or `
 
 ---
 
-## 3. Ready-to-Import Automation & Offline Audit Packs (Gumroad)
+## 3. Production Kits, Automation Packs & Offline Tools (4 Gumroad Products)
 
-| Product | What It Solves | Access |
-| --- | --- | --- |
-| [**OpsGuard Automation Pack (n8n & Make)**](https://havsoul.gumroad.com/l/opsguard-automation-pack) | 8 production-grade blueprints for invoice/payout reconciliation, lead deduplication & ICP routing, uptime/SSL anti-flap alerting, and AI Ops PII redaction + USD budget caps (with Python CLI validator). | [Get on Gumroad](https://havsoul.gumroad.com/l/opsguard-automation-pack) |
-| [**Local CSV & Invoice Instant Auditor Pro**](https://havsoul.gumroad.com/l/local-csv-invoice-auditor-pro) | 100% offline auditing for supplier invoices, Shopify/Stripe payouts, and bank CSVs — flags duplicate rows, column mismatches, negative anomalies, and formula injection without uploading files. | [Get on Gumroad](https://havsoul.gumroad.com/l/local-csv-invoice-auditor-pro) |
+| Product | Pricing | What It Solves | Access |
+| --- | --- | --- | --- |
+| [**OpsGuard Automation Pack (n8n & Make)**](https://havsoul.gumroad.com/l/opsguard-automation-pack) | `$29 / $49 / $79` one-time | 8 production-grade blueprints for invoice/payout reconciliation, lead deduplication & ICP routing, uptime/SSL anti-flap alerting, and AI Ops PII redaction + USD budget caps (with Python CLI validator). | [Get on Gumroad](https://havsoul.gumroad.com/l/opsguard-automation-pack) |
+| [**Local CSV & Invoice Instant Auditor Pro**](https://havsoul.gumroad.com/l/local-csv-invoice-auditor-pro) | One-time Pro license | 100% offline auditing for supplier invoices, Shopify/Stripe payouts, and bank CSVs — flags duplicate rows, column mismatches, negative anomalies, and formula injection without uploading files. | [Get on Gumroad](https://havsoul.gumroad.com/l/local-csv-invoice-auditor-pro) |
+| [**MCP Server & AI Agent Guardrail Production Starter Kit**](https://havsoul.gumroad.com/l/mcp-production-starter-kit) | `$29` Starter / `$49` Pro | 5 standalone Python (3.9+ stdlib) and TypeScript (Node 18+ ESM) `stdio` + Streamable HTTP MCP server templates with SSRF DNS/redirect defense, token-bucket rate limiting, prompt-injection quarantine, and micro-USD budget circuit breakers. | [Get on Gumroad](https://havsoul.gumroad.com/l/mcp-production-starter-kit) |
+| [**Web Table & Docs Clipper Pro**](https://havsoul.gumroad.com/l/web-table-docs-clipper-pro) | `$19` Personal / `$49` Team | 100% offline Chrome MV3 extension (`connect-src 'none'`) turning complex HTML tables (`colspan`/`rowspan`) & docs into GFM Markdown, deduplicated JSON, and Excel-safe UTF-8 BOM CSV (EN/JA/DE). *(Listing rollout; see [Storefront](https://havsoul.gumroad.com/))* | [Gumroad Listing](https://havsoul.gumroad.com/l/web-table-docs-clipper-pro) |
 
 ---
 
@@ -128,5 +137,5 @@ All 5 static sites run **100% locally in browser memory** (`connect-src 'none'`,
 ## Security & Data Boundaries
 
 - **Zero-PII Extraction:** All public-data MCP servers exclude personal contact fields and scrub embedded emails/phone numbers.
-- **SSRF-Hardened Networking:** Every HTTP client enforces HTTPS-only allowlists and blocks loopback, private RFC 1918, link-local, and cloud IMDS (`169.254.169.254`) addresses.
-- **Zero Server Uploads:** Every web utility executes purely client-side inside your browser tab.
+- **SSRF-Hardened Networking:** Every HTTP client and TLS socket enforces public-IP DNS pinning and blocks loopback, private RFC 1918, link-local, and cloud IMDS (`169.254.169.254`) addresses.
+- **Zero Server Uploads:** Every web utility and Chrome extension runs strictly client-side inside your browser tab.
