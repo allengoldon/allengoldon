@@ -11,6 +11,8 @@
 [![GEO Suite](https://img.shields.io/badge/GEO_Tools-llms.txt_%26_AI_Bots-1D4ED8?style=flat-square)](https://allengoldon.github.io/llms-txt-geo-tools/)
 [![OpenAPI Diff Studio](https://img.shields.io/badge/OpenAPI_Diff-Breaking_Checker-0D9488?style=flat-square)](https://allengoldon.github.io/openapi-diff-studio/)
 [![JSON Schema & Zod Studio](https://img.shields.io/badge/Schema_Studio-TS_%7C_Zod_%7C_Pydantic_%7C_TOON-0F766E?style=flat-square)](https://allengoldon.github.io/json-schema-zod-studio/)
+[![CSP & Security Studio](https://img.shields.io/badge/Security_Studio-CSP_%7C_Headers_A%2B--F_%7C_RFC9116-0F766E?style=flat-square)](https://allengoldon.github.io/csp-security-headers-studio/)
+[![TensorBlock MCP Directory](https://img.shields.io/badge/TensorBlock_MCP_Directory-13_Merged_Listings-2563EB?style=flat-square)](https://github.com/TensorBlock/awesome-mcp-servers)
 
 ---
 
@@ -70,7 +72,7 @@ Need a ready-to-paste config for **Claude Desktop**, **Cursor**, **Windsurf**, *
 
 ## 1. Apify Actors & Model Context Protocol (MCP) Servers (13 Tools)
 
-Every server ships with a **`v0.1.0` `pyproject.toml` (`uvx` / `pip` zero-clone install)** and runs as a **zero-dependency JSON-RPC 2.0 stdio MCP Server** for **Claude Desktop**, **Cursor**, **Windsurf**, **VS Code**, and **Cline** with `glama.json` verification metadata. **Ten (10) servers are live today** as Pay-Per-Event Apify Actors (with Hosted Cloud MCP endpoints); three additional specialized MCP servers are open-source `v0.1.0` releases rolling out to Apify Store.
+Every server ships with a **`v0.1.0` `pyproject.toml` (`uvx` / `pip` zero-clone install)** and runs as a **zero-dependency JSON-RPC 2.0 stdio MCP Server** for **Claude Desktop**, **Cursor**, **Windsurf**, **VS Code**, and **Cline** with `glama.json` verification metadata. **All 13 MCP servers are officially listed in the [TensorBlock MCP Directory](https://github.com/TensorBlock/awesome-mcp-servers) (13 merged PRs)**, and **ten (10) servers are live today** as Pay-Per-Event Apify Actors (with Hosted Cloud MCP endpoints); three additional specialized MCP servers are open-source `v0.1.0` releases rolling out to Apify Store.
 
 | # | MCP Server & Source | Apify Store & Hosted MCP | Exposed MCP Tools | Official Public Data Sources |
 | --- | --- | --- | --- | --- |
@@ -196,9 +198,9 @@ Run any of the 13 `v0.1.0` MCP servers in `claude_desktop_config.json` / `.curso
 
 ---
 
-## 4. Zero-Upload Privacy-First Free Web Suites (9 Live Sites)
+## 4. Zero-Upload Privacy-First Free Web Suites (10 Live Sites)
 
-All 9 static sites run **100% locally in browser memory** (`connect-src 'none'`, zero external CDNs, zero analytics trackers):
+All 10 static sites run **100% locally in browser memory** (`connect-src 'none'`, zero external CDNs, zero analytics trackers):
 
 1. [**DevPulse Tools**](https://allengoldon.github.io/devpulse-tools/) ([Source](https://github.com/allengoldon/devpulse-tools)) — E-commerce margin/VAT calculator (EN/JA/DE), CSV/TSV/JSON/Markdown table converter, local CSV quick auditor, and POSIX Cron & Regex lab.
 2. [**ZeroUpload Micro-Tools Hub**](https://allengoldon.github.io/zeroupload-micro-tools/) ([Source](https://github.com/allengoldon/zeroupload-micro-tools)) — 6 client-side suites: JSON/CSV/Diff, Cron simulator, Regex extractor, HTML5 Canvas Image/EXIF compressor, pure-JS PDF 1.4 builder/inspector, and Units/Timestamp/JWT decoder.
@@ -209,6 +211,7 @@ All 9 static sites run **100% locally in browser memory** (`connect-src 'none'`,
 7. [**DevPulse MCP Config Studio**](https://allengoldon.github.io/mcp-config-studio/) ([Source](https://github.com/allengoldon/mcp-config-studio)) — Zero-upload multi-client MCP Config Generator & JSON Schema Validator/Auto-Fixer for Claude Desktop, Cursor, Windsurf, VS Code, and Cline.
 8. [**DevPulse OpenAPI Diff Studio**](https://allengoldon.github.io/openapi-diff-studio/) ([Source](https://github.com/allengoldon/openapi-diff-studio)) — Zero-upload OpenAPI 3.x / Swagger 2.0, JSON Schema & Webhook Payload breaking-change checker with `BREAKING-CHANGES.md` export.
 9. [**DevPulse JSON Schema, Zod & Pydantic Studio**](https://allengoldon.github.io/json-schema-zod-studio/) ([Source](https://github.com/allengoldon/json-schema-zod-studio)) — Zero-upload JSON & subset-YAML converter (JSON Schema Draft-2020-12, TypeScript, Zod, Pydantic v2) plus LLM context token cost & TOON compactness estimator.
+10. [**DevPulse CSP & Security Headers Studio**](https://allengoldon.github.io/csp-security-headers-studio/) ([Source](https://github.com/allengoldon/csp-security-headers-studio)) — Zero-upload interactive CSP policy builder & linter, HTTP Security Header A+–F grader (Nginx/Cloudflare/Vercel/Apache remediation), RFC 9116 `security.txt`, and 14-bot AI-crawler `robots.txt` generator.
 
 ---
 
