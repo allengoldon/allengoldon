@@ -17,19 +17,49 @@
 > **Save 60%+ vs. `$246+` standalone kits — $0 monthly SaaS fees.**  
 > [**DevPulse B2B Ops, GEO, DevSecOps & MCP All-Access Bundle**](https://havsoul.gumroad.com/l/devpulse-all-access-bundle) *(Storefront rollout — preview the 7 live individual packs below)* bundles the complete zero-dependency source code of **4 flagship B2B suites** (`OpsGuard Automation Pack`, `MCP Production Starter Kit`, `AI Search GEO/SEO Agency Kit`, `DevSecOps & Vendor KYB Evidence Pack`), the **Unified B2B Audit Runner CLI** (`GEO + DevSecOps + OpenAPI Diff` in one White-Label HTML/PDF executive brief), and an **All-10 Live Apify MCP Enterprise Bridge** for Claude Desktop, Cursor, and Windsurf.
 
-### Zero-Clone `uvx` Flagship Quick Start (No Repo Clone Required)
+### Zero-Clone `uvx` Quick Start (All 13 `v0.1.0` MCPs — No Repo Clone Required)
 
-Run our 3 flagship `v0.1.0` MCP servers directly from GitHub in one command (`uvx` or `pip install git+https://github.com/allengoldon/...`):
+Run **any** of our 13 `v0.1.0` MCP servers directly from GitHub in one command (`uvx` or `pip install git+https://github.com/allengoldon/...`):
 
 ```bash
 # 1. API Changelog & Breaking Monitor (stdio MCP)
 uvx --from git+https://github.com/allengoldon/api-changelog-breaking-monitor api-changelog-breaking-monitor --mcp
 
-# 2. AI Site Readiness (llms.txt), Technical SEO & TLS Auditor (CLI or add --mcp)
+# 2. R&D Topic Radar MCP (arXiv + GitHub + OpenAlex)
+uvx --from git+https://github.com/allengoldon/rd-topic-radar-mcp rd-topic-radar-mcp --mcp
+
+# 3. Global Gov Tender & Procurement Radar MCP (UK FTS + World Bank)
+uvx --from git+https://github.com/allengoldon/global-tender-radar-mcp global-tender-radar-mcp --mcp
+
+# 4. AI Site Readiness (llms.txt), Technical SEO & TLS Auditor (CLI or add --mcp)
 uvx --from git+https://github.com/allengoldon/ai-site-seo-llms-audit-mcp ai-site-seo-llms-audit-mcp --url modelcontextprotocol.io
 
-# 3. CISA KEV & NIST NVD CVE Security Intelligence Radar (CLI or add --mcp)
+# 5. US Startup Funding (SEC Form D) & 8-K Radar MCP
+uvx --from git+https://github.com/allengoldon/us-startup-funding-radar-mcp us-startup-funding-radar-mcp --mcp
+
+# 6. npm & PyPI Supply Chain Health & OSV CVE Intel MCP
+uvx --from git+https://github.com/allengoldon/package-supply-chain-intel-mcp package-supply-chain-intel-mcp --mcp
+
+# 7. Hacker News & Show HN B2B Signal Radar MCP
+uvx --from git+https://github.com/allengoldon/hn-signal-radar-mcp hn-signal-radar-mcp --mcp
+
+# 8. OFAC Sanctions & Trade Compliance KYB Radar MCP
+uvx --from git+https://github.com/allengoldon/ofac-sanctions-kyb-radar-mcp ofac-sanctions-kyb-radar-mcp --mcp
+
+# 9. Domain TLS/SSL, DoH DNS (SPF/DMARC/CAA) & Security Headers Radar MCP
+uvx --from git+https://github.com/allengoldon/domain-tls-dns-security-mcp domain-tls-dns-security-mcp --mcp
+
+# 10. CISA KEV & NIST NVD CVE Security Intelligence Radar (CLI or add --mcp)
 uvx --from git+https://github.com/allengoldon/cisa-kev-nvd-radar-mcp cisa-kev-nvd-radar-mcp --kev-only --max-output-items 5
+
+# 11. ClinicalTrials.gov v2 & OpenFDA Biotech Radar MCP
+uvx --from git+https://github.com/allengoldon/clinical-trials-biotech-radar-mcp clinical-trials-biotech-radar-mcp --mcp
+
+# 12. Podcast RSS & Apple iTunes Show & Guest Intelligence Radar MCP
+uvx --from git+https://github.com/allengoldon/podcast-rss-intel-mcp podcast-rss-intel-mcp --mcp
+
+# 13. US Grants.gov & USASpending Federal Funding Radar MCP
+uvx --from git+https://github.com/allengoldon/grants-gov-funding-radar-mcp grants-gov-funding-radar-mcp --mcp
 ```
 
 Need a ready-to-paste config for **Claude Desktop**, **Cursor**, **Windsurf**, **VS Code**, or **Cline**? Use our free zero-upload [**DevPulse MCP Config Studio**](https://allengoldon.github.io/mcp-config-studio/).
@@ -38,23 +68,23 @@ Need a ready-to-paste config for **Claude Desktop**, **Cursor**, **Windsurf**, *
 
 ## 1. Apify Actors & Model Context Protocol (MCP) Servers (13 Tools)
 
-Every server runs as a **zero-dependency JSON-RPC 2.0 stdio MCP Server** for **Claude Desktop**, **Cursor**, **Windsurf**, **VS Code**, and **Cline** with `glama.json` verification metadata. **Ten (10) servers are live today** as Pay-Per-Event Apify Actors (with Hosted Cloud MCP endpoints); three additional specialized MCP servers are open-source / rolling out to Apify Store.
+Every server ships with a **`v0.1.0` `pyproject.toml` (`uvx` / `pip` zero-clone install)** and runs as a **zero-dependency JSON-RPC 2.0 stdio MCP Server** for **Claude Desktop**, **Cursor**, **Windsurf**, **VS Code**, and **Cline** with `glama.json` verification metadata. **Ten (10) servers are live today** as Pay-Per-Event Apify Actors (with Hosted Cloud MCP endpoints); three additional specialized MCP servers are open-source `v0.1.0` releases rolling out to Apify Store.
 
 | # | MCP Server & Source | Apify Store & Hosted MCP | Exposed MCP Tools | Official Public Data Sources |
 | --- | --- | --- | --- | --- |
 | 1 | [**API Changelog & Breaking Monitor**](https://github.com/allengoldon/api-changelog-breaking-monitor) (`v0.1.0` · `uvx`) | [Apify Store](https://apify.com/devpulse_labs/api-changelog-breaking-monitor) · [Hosted MCP](https://mcp.apify.com/?actors=devpulse_labs/api-changelog-breaking-monitor) | `diff_openapi_specs`, `check_api_changelogs` | OpenAPI/Swagger specs, GitHub Releases, RSS/Atom, HTML changelogs |
-| 2 | [**R&D Topic Radar MCP**](https://github.com/allengoldon/rd-topic-radar-mcp) | [Apify Store](https://apify.com/devpulse_labs/rd-topic-radar-mcp) · [Hosted MCP](https://mcp.apify.com/?actors=devpulse_labs/rd-topic-radar-mcp) | `search_rd_topic`, `get_source_coverage`, `estimate_ppe_cost` | arXiv Atom API, GitHub Search/Releases, OpenAlex Works API |
-| 3 | [**Global Gov Tender & Procurement Radar**](https://github.com/allengoldon/global-tender-radar-mcp) | [Apify Store](https://apify.com/devpulse_labs/global-tender-radar-mcp) · [Hosted MCP](https://mcp.apify.com/?actors=devpulse_labs/global-tender-radar-mcp) | `search_global_tenders`, `get_tender_brief`, `list_supported_sources` | UK Find a Tender Service (OCDS), World Bank Procurement Notices |
+| 2 | [**R&D Topic Radar MCP**](https://github.com/allengoldon/rd-topic-radar-mcp) (`v0.1.0` · `uvx`) | [Apify Store](https://apify.com/devpulse_labs/rd-topic-radar-mcp) · [Hosted MCP](https://mcp.apify.com/?actors=devpulse_labs/rd-topic-radar-mcp) | `search_rd_topic`, `get_source_coverage`, `estimate_ppe_cost` | arXiv Atom API, GitHub Search/Releases, OpenAlex Works API |
+| 3 | [**Global Gov Tender & Procurement Radar**](https://github.com/allengoldon/global-tender-radar-mcp) (`v0.1.0` · `uvx`) | [Apify Store](https://apify.com/devpulse_labs/global-tender-radar-mcp) · [Hosted MCP](https://mcp.apify.com/?actors=devpulse_labs/global-tender-radar-mcp) | `search_global_tenders`, `get_tender_brief`, `list_supported_sources` | UK Find a Tender Service (OCDS), World Bank Procurement Notices |
 | 4 | [**AI Site Readiness (`llms.txt`) & SEO Auditor**](https://github.com/allengoldon/ai-site-seo-llms-audit-mcp) (`v0.1.0` · `uvx`) | [Apify Store](https://apify.com/devpulse_labs/ai-site-seo-llms-audit-mcp) · [Hosted MCP](https://mcp.apify.com/?actors=devpulse_labs/ai-site-seo-llms-audit-mcp) | `audit_site_readiness`, `check_ai_crawler_policy`, `get_audit_report_markdown` | `/llms.txt`, `/robots.txt`, XML Sitemaps, HTML/JSON-LD, TLS Socket |
-| 5 | [**US Startup Funding (Form D) & 8-K Radar**](https://github.com/allengoldon/us-startup-funding-radar-mcp) | [Apify Store](https://apify.com/devpulse_labs/us-startup-funding-radar-mcp) · [Hosted MCP](https://mcp.apify.com/?actors=devpulse_labs/us-startup-funding-radar-mcp) | `search_us_funding_signals`, `get_funding_radar_brief`, `list_supported_sources` | SEC EDGAR EFTS, Submissions JSON, Form D XML (`sec.gov`) |
-| 6 | [**npm & PyPI Supply Chain & OSV Intel**](https://github.com/allengoldon/package-supply-chain-intel-mcp) | [Apify Store](https://apify.com/devpulse_labs/package-supply-chain-intel-mcp) · [Hosted MCP](https://mcp.apify.com/?actors=devpulse_labs/package-supply-chain-intel-mcp) | `audit_package_supply_chain`, `get_package_health_brief`, `list_supported_registries` | npm Registry, npm Downloads, PyPI JSON, OSV.dev Vulnerability API |
-| 7 | [**Hacker News & Show HN Signal Radar**](https://github.com/allengoldon/hn-signal-radar-mcp) | [Apify Store](https://apify.com/devpulse_labs/hn-signal-radar-mcp) · [Hosted MCP](https://mcp.apify.com/?actors=devpulse_labs/hn-signal-radar-mcp) | `scan_hn_signals`, `get_hn_trend_brief`, `list_hn_sources_and_taxonomy` | Algolia Hacker News Search API v1 (`hn.algolia.com/api/v1`) |
-| 8 | [**OFAC Sanctions & Trade KYB Radar**](https://github.com/allengoldon/ofac-sanctions-kyb-radar-mcp) | [Apify Store](https://apify.com/devpulse_labs/ofac-sanctions-kyb-radar-mcp) · [Hosted MCP](https://mcp.apify.com/?actors=devpulse_labs/ofac-sanctions-kyb-radar-mcp) | `screen_entities`, `generate_compliance_audit_brief`, `list_supported_sources` | US Treasury OFAC SDN & Non-SDN, US Trade.gov Consolidated Screening List |
-| 9 | [**Domain TLS/SSL, DoH DNS & Security Headers Radar**](https://github.com/allengoldon/domain-tls-dns-security-mcp) | [Apify Store](https://apify.com/devpulse_labs/domain-tls-dns-security-mcp) · [Hosted MCP](https://mcp.apify.com/?actors=devpulse_labs/domain-tls-dns-security-mcp) | `audit_domains`, `generate_security_posture_brief`, `list_security_checks` | Direct SNI TLS Sockets, Cloudflare/Google DoH (`SPF`/`DMARC`/`DKIM`/`BIMI`/`CAA`), HTTPS Headers |
+| 5 | [**US Startup Funding (Form D) & 8-K Radar**](https://github.com/allengoldon/us-startup-funding-radar-mcp) (`v0.1.0` · `uvx`) | [Apify Store](https://apify.com/devpulse_labs/us-startup-funding-radar-mcp) · [Hosted MCP](https://mcp.apify.com/?actors=devpulse_labs/us-startup-funding-radar-mcp) | `search_us_funding_signals`, `get_funding_radar_brief`, `list_supported_sources` | SEC EDGAR EFTS, Submissions JSON, Form D XML (`sec.gov`) |
+| 6 | [**npm & PyPI Supply Chain & OSV Intel**](https://github.com/allengoldon/package-supply-chain-intel-mcp) (`v0.1.0` · `uvx`) | [Apify Store](https://apify.com/devpulse_labs/package-supply-chain-intel-mcp) · [Hosted MCP](https://mcp.apify.com/?actors=devpulse_labs/package-supply-chain-intel-mcp) | `audit_package_supply_chain`, `get_package_health_brief`, `list_supported_registries` | npm Registry, npm Downloads, PyPI JSON, OSV.dev Vulnerability API |
+| 7 | [**Hacker News & Show HN Signal Radar**](https://github.com/allengoldon/hn-signal-radar-mcp) (`v0.1.0` · `uvx`) | [Apify Store](https://apify.com/devpulse_labs/hn-signal-radar-mcp) · [Hosted MCP](https://mcp.apify.com/?actors=devpulse_labs/hn-signal-radar-mcp) | `scan_hn_signals`, `get_hn_trend_brief`, `list_hn_sources_and_taxonomy` | Algolia Hacker News Search API v1 (`hn.algolia.com/api/v1`) |
+| 8 | [**OFAC Sanctions & Trade KYB Radar**](https://github.com/allengoldon/ofac-sanctions-kyb-radar-mcp) (`v0.1.0` · `uvx`) | [Apify Store](https://apify.com/devpulse_labs/ofac-sanctions-kyb-radar-mcp) · [Hosted MCP](https://mcp.apify.com/?actors=devpulse_labs/ofac-sanctions-kyb-radar-mcp) | `screen_entities`, `generate_compliance_audit_brief`, `list_supported_sources` | US Treasury OFAC SDN & Non-SDN, US Trade.gov Consolidated Screening List |
+| 9 | [**Domain TLS/SSL, DoH DNS & Security Headers Radar**](https://github.com/allengoldon/domain-tls-dns-security-mcp) (`v0.1.0` · `uvx`) | [Apify Store](https://apify.com/devpulse_labs/domain-tls-dns-security-mcp) · [Hosted MCP](https://mcp.apify.com/?actors=devpulse_labs/domain-tls-dns-security-mcp) | `audit_domains`, `generate_security_posture_brief`, `list_security_checks` | Direct SNI TLS Sockets, Cloudflare/Google DoH (`SPF`/`DMARC`/`DKIM`/`BIMI`/`CAA`), HTTPS Headers |
 | 10 | [**CISA KEV & NIST NVD CVE Radar**](https://github.com/allengoldon/cisa-kev-nvd-radar-mcp) (`v0.1.0` · `uvx`) | [Apify Store](https://apify.com/devpulse_labs/cisa-kev-nvd-radar-mcp) · [Hosted MCP](https://mcp.apify.com/?actors=devpulse_labs/cisa-kev-nvd-radar-mcp) | `search_kev_nvd_vulnerabilities`, `lookup_cve_intelligence`, `get_kev_security_brief`, `list_intel_sources` | CISA Known Exploited Vulnerabilities (KEV) Catalog, NIST NVD CVE 2.0 API |
-| 11 | [**ClinicalTrials.gov v2 & OpenFDA Biotech Radar**](https://github.com/allengoldon/clinical-trials-biotech-radar-mcp) | [DevPulse Labs Store](https://apify.com/devpulse_labs) *(Store listing pending; stdio ready)* | `search_clinical_trials`, `lookup_nct_trial_intel`, `lookup_fda_drug_approvals`, `get_clinical_trials_brief`, `list_intel_sources` | NIH ClinicalTrials.gov API v2, FDA OpenFDA Drugs@FDA API |
-| 12 | [**Podcast RSS & Apple iTunes Intel Radar**](https://github.com/allengoldon/podcast-rss-intel-mcp) | [DevPulse Labs Store](https://apify.com/devpulse_labs) *(Store listing pending; stdio ready)* | `search_podcasts_and_rss`, `inspect_podcast_rss_feeds`, `get_podcast_intel_brief`, `list_intel_sources` | Apple iTunes Podcast Search API, Public RSS 2.0 / Atom 1.0 XML Feeds |
-| 13 | [**US Grants.gov & USASpending Federal Funding Radar**](https://github.com/allengoldon/grants-gov-funding-radar-mcp) | [DevPulse Labs Store](https://apify.com/devpulse_labs) *(Repo & Store rollout pending)* | `search_federal_grants`, `fetch_grant_opportunity_details`, `get_grants_funding_brief`, `list_funding_sources` | Grants.gov (`search2` & `fetchOpportunity`), USASpending.gov Awards API v2 |
+| 11 | [**ClinicalTrials.gov v2 & OpenFDA Biotech Radar**](https://github.com/allengoldon/clinical-trials-biotech-radar-mcp) (`v0.1.0` · `uvx`) | [DevPulse Labs Store](https://apify.com/devpulse_labs) *(Store listing pending; uvx/stdio ready)* | `search_clinical_trials`, `lookup_nct_trial_intel`, `lookup_fda_drug_approvals`, `get_clinical_trials_brief`, `list_intel_sources` | NIH ClinicalTrials.gov API v2, FDA OpenFDA Drugs@FDA API |
+| 12 | [**Podcast RSS & Apple iTunes Intel Radar**](https://github.com/allengoldon/podcast-rss-intel-mcp) (`v0.1.0` · `uvx`) | [DevPulse Labs Store](https://apify.com/devpulse_labs) *(Store listing pending; uvx/stdio ready)* | `search_podcasts_and_rss`, `inspect_podcast_rss_feeds`, `get_podcast_intel_brief`, `list_intel_sources` | Apple iTunes Podcast Search API, Public RSS 2.0 / Atom 1.0 XML Feeds |
+| 13 | [**US Grants.gov & USASpending Federal Funding Radar**](https://github.com/allengoldon/grants-gov-funding-radar-mcp) (`v0.1.0` · `uvx`) | [DevPulse Labs Store](https://apify.com/devpulse_labs) *(Store listing pending; uvx/stdio ready)* | `search_federal_grants`, `fetch_grant_opportunity_details`, `get_grants_funding_brief`, `list_funding_sources` | Grants.gov (`search2` & `fetchOpportunity`), USASpending.gov Awards API v2 |
 
 ---
 
@@ -83,9 +113,9 @@ Connect all 10 live Apify Store Actors directly in **Claude Desktop** (`claude_d
 }
 ```
 
-### Option B — Local Zero-Dependency Stdio MCP (All 13 Servers, No API Keys Required)
+### Option B — Local Zero-Clone `uvx` Stdio MCP (All 13 `v0.1.0` Servers, No API Keys Required)
 
-Use `uvx --from git+https://github.com/allengoldon/...` for our 3 flagship `v0.1.0` repos or clone any of the 13 repositories and wire them into `claude_desktop_config.json` / `.cursor/mcp.json` using Python 3.9+ standard library only:
+Run any of the 13 `v0.1.0` MCP servers in `claude_desktop_config.json` / `.cursor/mcp.json` directly via `uvx --from git+https://github.com/allengoldon/...` with zero manual cloning and Python 3.9+ standard library only:
 
 ```json
 {
@@ -95,62 +125,52 @@ Use `uvx --from git+https://github.com/allengoldon/...` for our 3 flagship `v0.1
       "args": ["--from", "git+https://github.com/allengoldon/api-changelog-breaking-monitor", "api-changelog-breaking-monitor", "--mcp"]
     },
     "rd-topic-radar": {
-      "command": "python3",
-      "args": ["-m", "src.mcp_server"],
-      "cwd": "/path/to/rd-topic-radar-mcp"
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/allengoldon/rd-topic-radar-mcp", "rd-topic-radar-mcp", "--mcp"]
     },
     "global-tender-radar": {
-      "command": "python3",
-      "args": ["-B", "-m", "src.main", "--mcp"],
-      "cwd": "/path/to/global-tender-radar-mcp"
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/allengoldon/global-tender-radar-mcp", "global-tender-radar-mcp", "--mcp"]
     },
     "ai-site-seo-llms-audit": {
       "command": "uvx",
       "args": ["--from", "git+https://github.com/allengoldon/ai-site-seo-llms-audit-mcp", "ai-site-seo-llms-audit-mcp", "--mcp"]
     },
     "us-startup-funding-radar": {
-      "command": "python3",
-      "args": ["-B", "-m", "src.main", "--mcp"],
-      "cwd": "/path/to/us-startup-funding-radar-mcp"
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/allengoldon/us-startup-funding-radar-mcp", "us-startup-funding-radar-mcp", "--mcp"]
     },
     "package-supply-chain-intel": {
-      "command": "python3",
-      "args": ["-B", "-m", "src.main", "--mcp"],
-      "cwd": "/path/to/package-supply-chain-intel-mcp"
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/allengoldon/package-supply-chain-intel-mcp", "package-supply-chain-intel-mcp", "--mcp"]
     },
     "hn-signal-radar": {
-      "command": "python3",
-      "args": ["-B", "-m", "src.main", "--mcp"],
-      "cwd": "/path/to/hn-signal-radar-mcp"
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/allengoldon/hn-signal-radar-mcp", "hn-signal-radar-mcp", "--mcp"]
     },
     "ofac-sanctions-kyb-radar": {
-      "command": "python3",
-      "args": ["-B", "-m", "src.main", "--mcp"],
-      "cwd": "/path/to/ofac-sanctions-kyb-radar-mcp"
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/allengoldon/ofac-sanctions-kyb-radar-mcp", "ofac-sanctions-kyb-radar-mcp", "--mcp"]
     },
     "domain-tls-dns-security": {
-      "command": "python3",
-      "args": ["-B", "-m", "src.main", "--mcp"],
-      "cwd": "/path/to/domain-tls-dns-security-mcp"
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/allengoldon/domain-tls-dns-security-mcp", "domain-tls-dns-security-mcp", "--mcp"]
     },
     "cisa-kev-nvd-radar": {
       "command": "uvx",
       "args": ["--from", "git+https://github.com/allengoldon/cisa-kev-nvd-radar-mcp", "cisa-kev-nvd-radar-mcp", "--mcp"]
     },
     "clinical-trials-biotech-radar": {
-      "command": "python3",
-      "args": ["-B", "-m", "src.main", "--mcp"],
-      "cwd": "/path/to/clinical-trials-biotech-radar-mcp"
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/allengoldon/clinical-trials-biotech-radar-mcp", "clinical-trials-biotech-radar-mcp", "--mcp"]
     },
     "podcast-rss-intel": {
-      "command": "python3",
-      "args": ["-B", "-m", "src.main", "--mcp"],
-      "cwd": "/path/to/podcast-rss-intel-mcp"
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/allengoldon/podcast-rss-intel-mcp", "podcast-rss-intel-mcp", "--mcp"]
     },
     "grants-gov-funding-radar": {
-      "command": "python3",
-      "args": ["-B", "-m", "src.main", "--mcp"],
-      "cwd": "/path/to/grants-gov-funding-radar-mcp"
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/allengoldon/grants-gov-funding-radar-mcp", "grants-gov-funding-radar-mcp", "--mcp"]
     }
   }
 }
