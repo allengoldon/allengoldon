@@ -9,6 +9,8 @@
 [![MCP Config Studio](https://img.shields.io/badge/MCP_Studio-Config_Generator-7C3AED?style=flat-square)](https://allengoldon.github.io/mcp-config-studio/)
 [![Privacy First](https://img.shields.io/badge/Web_Tools-Zero_Upload-0F766E?style=flat-square)](https://allengoldon.github.io/zeroupload-micro-tools/)
 [![GEO Suite](https://img.shields.io/badge/GEO_Tools-llms.txt_%26_AI_Bots-1D4ED8?style=flat-square)](https://allengoldon.github.io/llms-txt-geo-tools/)
+[![OpenAPI Diff Studio](https://img.shields.io/badge/OpenAPI_Diff-Breaking_Checker-0D9488?style=flat-square)](https://allengoldon.github.io/openapi-diff-studio/)
+[![JSON Schema & Zod Studio](https://img.shields.io/badge/Schema_Studio-TS_%7C_Zod_%7C_Pydantic_%7C_TOON-0F766E?style=flat-square)](https://allengoldon.github.io/json-schema-zod-studio/)
 
 ---
 
@@ -194,9 +196,9 @@ Run any of the 13 `v0.1.0` MCP servers in `claude_desktop_config.json` / `.curso
 
 ---
 
-## 4. Zero-Upload Privacy-First Free Web Suites (7 Live Sites)
+## 4. Zero-Upload Privacy-First Free Web Suites (9 Live Sites)
 
-All 7 static sites run **100% locally in browser memory** (`connect-src 'none'`, zero external CDNs, zero analytics trackers):
+All 9 static sites run **100% locally in browser memory** (`connect-src 'none'`, zero external CDNs, zero analytics trackers):
 
 1. [**DevPulse Tools**](https://allengoldon.github.io/devpulse-tools/) ([Source](https://github.com/allengoldon/devpulse-tools)) — E-commerce margin/VAT calculator (EN/JA/DE), CSV/TSV/JSON/Markdown table converter, local CSV quick auditor, and POSIX Cron & Regex lab.
 2. [**ZeroUpload Micro-Tools Hub**](https://allengoldon.github.io/zeroupload-micro-tools/) ([Source](https://github.com/allengoldon/zeroupload-micro-tools)) — 6 client-side suites: JSON/CSV/Diff, Cron simulator, Regex extractor, HTML5 Canvas Image/EXIF compressor, pure-JS PDF 1.4 builder/inspector, and Units/Timestamp/JWT decoder.
@@ -205,6 +207,8 @@ All 7 static sites run **100% locally in browser memory** (`connect-src 'none'`,
 5. [**DevPulse Extension Privacy Hub**](https://allengoldon.github.io/devpulse-privacy-pages/) ([Source](https://github.com/allengoldon/devpulse-privacy-pages)) — Zero-telemetry privacy policy documentation for DevPulse Labs local-first Chrome extensions.
 6. [**DevPulse GEO Tools (`llms.txt`, AI `robots.txt` & Schema.org)**](https://allengoldon.github.io/llms-txt-geo-tools/) ([Source](https://github.com/allengoldon/llms-txt-geo-tools)) — Zero-upload `llms.txt` & `llms-full.txt` generator + SPA Soft-404 validator, 14 AI crawlers `robots.txt` policy builder & diff comparator, and Schema.org JSON-LD (`SoftwareApplication`, `FAQPage`, `Organization`, `@graph`) validator.
 7. [**DevPulse MCP Config Studio**](https://allengoldon.github.io/mcp-config-studio/) ([Source](https://github.com/allengoldon/mcp-config-studio)) — Zero-upload multi-client MCP Config Generator & JSON Schema Validator/Auto-Fixer for Claude Desktop, Cursor, Windsurf, VS Code, and Cline.
+8. [**DevPulse OpenAPI Diff Studio**](https://allengoldon.github.io/openapi-diff-studio/) ([Source](https://github.com/allengoldon/openapi-diff-studio)) — Zero-upload OpenAPI 3.x / Swagger 2.0, JSON Schema & Webhook Payload breaking-change checker with `BREAKING-CHANGES.md` export.
+9. [**DevPulse JSON Schema, Zod & Pydantic Studio**](https://allengoldon.github.io/json-schema-zod-studio/) ([Source](https://github.com/allengoldon/json-schema-zod-studio)) — Zero-upload JSON & subset-YAML converter (JSON Schema Draft-2020-12, TypeScript, Zod, Pydantic v2) plus LLM context token cost & TOON compactness estimator.
 
 ---
 
