@@ -12,7 +12,8 @@
 [![OpenAPI Diff Studio](https://img.shields.io/badge/OpenAPI_Diff-Breaking_Checker-0D9488?style=flat-square)](https://allengoldon.github.io/openapi-diff-studio/)
 [![JSON Schema & Zod Studio](https://img.shields.io/badge/Schema_Studio-TS_%7C_Zod_%7C_Pydantic_%7C_TOON-0F766E?style=flat-square)](https://allengoldon.github.io/json-schema-zod-studio/)
 [![CSP & Security Studio](https://img.shields.io/badge/Security_Studio-CSP_%7C_Headers_A%2B--F_%7C_RFC9116-0F766E?style=flat-square)](https://allengoldon.github.io/csp-security-headers-studio/)
-[![TensorBlock MCP Directory](https://img.shields.io/badge/TensorBlock_MCP_Directory-13_Merged_Listings-2563EB?style=flat-square)](https://github.com/TensorBlock/awesome-mcp-servers)
+[![n8n Auditor Studio](https://img.shields.io/badge/n8n_Auditor-Graph_%7C_Secrets_%7C_PPE-0F766E?style=flat-square)](https://allengoldon.github.io/n8n-workflow-json-auditor-studio/)
+[![External MCP Directories](https://img.shields.io/badge/External_MCP_Directories-21_Merged_Listings-2563EB?style=flat-square)](https://github.com/TensorBlock/awesome-mcp-servers)
 
 ---
 
@@ -21,9 +22,9 @@
 > **Save 60%+ vs. `$246+` standalone kits — $0 monthly SaaS fees.**  
 > [**DevPulse B2B Ops, GEO, DevSecOps & MCP All-Access Bundle**](https://havsoul.gumroad.com/l/devpulse-all-access-bundle) *(Storefront rollout — preview the 7 live individual packs below)* bundles the complete zero-dependency source code of **4 flagship B2B suites** (`OpsGuard Automation Pack`, `MCP Production Starter Kit`, `AI Search GEO/SEO Agency Kit`, `DevSecOps & Vendor KYB Evidence Pack`), the **Unified B2B Audit Runner CLI** (`GEO + DevSecOps + OpenAPI Diff` in one White-Label HTML/PDF executive brief), and an **All-10 Live Apify MCP Enterprise Bridge** for Claude Desktop, Cursor, and Windsurf.
 
-### Zero-Clone `uvx` Quick Start (All 13 `v0.1.0` MCPs — No Repo Clone Required)
+### Zero-Clone `uvx` Quick Start (All 17 `v0.1.0` MCPs — No Repo Clone Required)
 
-Run **any** of our 13 `v0.1.0` MCP servers directly from GitHub in one command (`uvx` or `pip install git+https://github.com/allengoldon/...`):
+Run **any** of our 17 `v0.1.0` MCP servers directly from GitHub in one command (`uvx` or `pip install git+https://github.com/allengoldon/...`):
 
 ```bash
 # 1. API Changelog & Breaking Monitor (stdio MCP)
@@ -64,15 +65,27 @@ uvx --from git+https://github.com/allengoldon/podcast-rss-intel-mcp podcast-rss-
 
 # 13. US Grants.gov & USASpending Federal Funding Radar MCP
 uvx --from git+https://github.com/allengoldon/grants-gov-funding-radar-mcp grants-gov-funding-radar-mcp --mcp
+
+# 14. SEC EDGAR 8-K, 10-K, 13F, Form 4 & XBRL Radar MCP
+uvx --from git+https://github.com/allengoldon/sec-edgar-13f-8k-radar-mcp sec-edgar-13f-8k-radar-mcp --mcp
+
+# 15. OpenFDA Medical Device Recall, 510(k) & Drug Enforcement Radar MCP
+uvx --from git+https://github.com/allengoldon/openfda-regulatory-radar-mcp openfda-regulatory-radar-mcp --mcp
+
+# 16. US Federal Register Rulemaking & Executive Order Radar MCP
+uvx --from git+https://github.com/allengoldon/federal-register-rulemaking-radar-mcp federal-register-rulemaking-radar-mcp --mcp
+
+# 17. Website Tech Stack, Security Headers (A+-F) & AI Readiness MCP
+uvx --from git+https://github.com/allengoldon/website-tech-stack-headers-mcp website-tech-stack-headers-mcp --mcp
 ```
 
 Need a ready-to-paste config for **Claude Desktop**, **Cursor**, **Windsurf**, **VS Code**, or **Cline**? Use our free zero-upload [**DevPulse MCP Config Studio**](https://allengoldon.github.io/mcp-config-studio/).
 
 ---
 
-## 1. Apify Actors & Model Context Protocol (MCP) Servers (13 Tools)
+## 1. Apify Actors & Model Context Protocol (MCP) Servers (17 MCP Server Repos)
 
-Every server ships with a **`v0.1.0` `pyproject.toml` (`uvx` / `pip` zero-clone install)** and runs as a **zero-dependency JSON-RPC 2.0 stdio MCP Server** for **Claude Desktop**, **Cursor**, **Windsurf**, **VS Code**, and **Cline** with `glama.json` verification metadata. **All 13 MCP servers are officially listed in the [TensorBlock MCP Directory](https://github.com/TensorBlock/awesome-mcp-servers) (13 merged PRs)**, and **ten (10) servers are live today** as Pay-Per-Event Apify Actors (with Hosted Cloud MCP endpoints); three additional specialized MCP servers are open-source `v0.1.0` releases rolling out to Apify Store.
+Every server ships with a **`v0.1.0` `pyproject.toml` (`uvx` / `pip` zero-clone install)** and runs as a **zero-dependency JSON-RPC 2.0 stdio MCP Server** for **Claude Desktop**, **Cursor**, **Windsurf**, **VS Code**, and **Cline** with `glama.json` verification metadata. **21 external MCP directory listings are merged** (13 in [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers) + 8 in [toolsdk-ai/toolsdk-mcp-registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry)), and **ten (10) servers are live today** as Pay-Per-Event Apify Actors (with Hosted Cloud MCP endpoints); seven additional specialized MCP servers are open-source `v0.1.0` releases rolling out to Apify Store.
 
 | # | MCP Server & Source | Apify Store & Hosted MCP | Exposed MCP Tools | Official Public Data Sources |
 | --- | --- | --- | --- | --- |
@@ -89,6 +102,10 @@ Every server ships with a **`v0.1.0` `pyproject.toml` (`uvx` / `pip` zero-clone 
 | 11 | [**ClinicalTrials.gov v2 & OpenFDA Biotech Radar**](https://github.com/allengoldon/clinical-trials-biotech-radar-mcp) (`v0.1.0` · `uvx`) | [DevPulse Labs Store](https://apify.com/devpulse_labs) *(Store listing pending; uvx/stdio ready)* | `search_clinical_trials`, `lookup_nct_trial_intel`, `lookup_fda_drug_approvals`, `get_clinical_trials_brief`, `list_intel_sources` | NIH ClinicalTrials.gov API v2, FDA OpenFDA Drugs@FDA API |
 | 12 | [**Podcast RSS & Apple iTunes Intel Radar**](https://github.com/allengoldon/podcast-rss-intel-mcp) (`v0.1.0` · `uvx`) | [DevPulse Labs Store](https://apify.com/devpulse_labs) *(Store listing pending; uvx/stdio ready)* | `search_podcasts_and_rss`, `inspect_podcast_rss_feeds`, `get_podcast_intel_brief`, `list_intel_sources` | Apple iTunes Podcast Search API, Public RSS 2.0 / Atom 1.0 XML Feeds |
 | 13 | [**US Grants.gov & USASpending Federal Funding Radar**](https://github.com/allengoldon/grants-gov-funding-radar-mcp) (`v0.1.0` · `uvx`) | [DevPulse Labs Store](https://apify.com/devpulse_labs) *(Store listing pending; uvx/stdio ready)* | `search_federal_grants`, `fetch_grant_opportunity_details`, `get_grants_funding_brief`, `list_funding_sources` | Grants.gov (`search2` & `fetchOpportunity`), USASpending.gov Awards API v2 |
+| 14 | [**SEC EDGAR 8-K, 10-K, 13F, Form 4 & XBRL Radar**](https://github.com/allengoldon/sec-edgar-13f-8k-radar-mcp) (`v0.1.0` · `uvx`) | [DevPulse Labs Store](https://apify.com/devpulse_labs) *(Store listing pending; uvx/stdio ready)* | `search_sec_edgar_filings`, `lookup_company_xbrl_facts`, `get_sec_filing_brief`, `list_sec_edgar_sources` | SEC EDGAR JSON APIs (`sec.gov`, `data.sec.gov`, `efts.sec.gov`) |
+| 15 | [**OpenFDA Medical Device Recall, 510(k) & Drug Radar**](https://github.com/allengoldon/openfda-regulatory-radar-mcp) (`v0.1.0` · `uvx`) | [DevPulse Labs Store](https://apify.com/devpulse_labs) *(Store listing pending; uvx/stdio ready)* | `search_fda_regulatory_signals`, `lookup_510k_clearance`, `get_fda_regulatory_brief`, `list_openfda_sources` | Official OpenFDA JSON APIs (`api.fda.gov`) |
+| 16 | [**US Federal Register Rulemaking & EO Radar**](https://github.com/allengoldon/federal-register-rulemaking-radar-mcp) (`v0.1.0` · `uvx`) | [DevPulse Labs Store](https://apify.com/devpulse_labs) *(Store listing pending; uvx/stdio ready)* | `search_federal_register`, `lookup_federal_register_document`, `list_federal_register_agencies`, `get_federal_register_brief`, `list_federal_register_sources` | US Federal Register API v1 (`federalregister.gov`) |
+| 17 | [**Website Tech Stack, Security Headers (A+-F) & AI Readiness**](https://github.com/allengoldon/website-tech-stack-headers-mcp) (`v0.1.0` · `uvx`) | [DevPulse Labs Store](https://apify.com/devpulse_labs) *(Store listing pending; uvx/stdio ready)* | `fingerprint_websites`, `audit_security_headers`, `check_ai_agent_readiness`, `get_tech_stack_audit_brief`, `list_tech_signatures` | Direct HTTP/HTML/TLS Sockets, `/llms.txt`, `/robots.txt`, JSON-LD |
 
 ---
 
@@ -117,9 +134,9 @@ Connect all 10 live Apify Store Actors directly in **Claude Desktop** (`claude_d
 }
 ```
 
-### Option B — Local Zero-Clone `uvx` Stdio MCP (All 13 `v0.1.0` Servers, No API Keys Required)
+### Option B — Local Zero-Clone `uvx` Stdio MCP (All 17 `v0.1.0` Servers, No API Keys Required)
 
-Run any of the 13 `v0.1.0` MCP servers in `claude_desktop_config.json` / `.cursor/mcp.json` directly via `uvx --from git+https://github.com/allengoldon/...` with zero manual cloning and Python 3.9+ standard library only:
+Run any of the 17 `v0.1.0` MCP servers in `claude_desktop_config.json` / `.cursor/mcp.json` directly via `uvx --from git+https://github.com/allengoldon/...` with zero manual cloning and Python 3.9+ standard library only:
 
 ```json
 {
@@ -175,6 +192,22 @@ Run any of the 13 `v0.1.0` MCP servers in `claude_desktop_config.json` / `.curso
     "grants-gov-funding-radar": {
       "command": "uvx",
       "args": ["--from", "git+https://github.com/allengoldon/grants-gov-funding-radar-mcp", "grants-gov-funding-radar-mcp", "--mcp"]
+    },
+    "sec-edgar-13f-8k-radar": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/allengoldon/sec-edgar-13f-8k-radar-mcp", "sec-edgar-13f-8k-radar-mcp", "--mcp"]
+    },
+    "openfda-regulatory-radar": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/allengoldon/openfda-regulatory-radar-mcp", "openfda-regulatory-radar-mcp", "--mcp"]
+    },
+    "federal-register-rulemaking-radar": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/allengoldon/federal-register-rulemaking-radar-mcp", "federal-register-rulemaking-radar-mcp", "--mcp"]
+    },
+    "website-tech-stack-headers": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/allengoldon/website-tech-stack-headers-mcp", "website-tech-stack-headers-mcp", "--mcp"]
     }
   }
 }
@@ -195,12 +228,13 @@ Run any of the 13 `v0.1.0` MCP servers in `claude_desktop_config.json` / `.curso
 | 6 | [**DevSecOps & Vendor KYB Evidence Pack**](https://havsoul.gumroad.com/l/devsecops-evidence-pack) | `$29` Solo / `$59` Team | **Live** — Zero-dependency Python 3.9+ CLI scanning `package.json`/`requirements.txt`/`Dockerfile` + TLS/SPF/DMARC/Headers, printable White-Label Security Evidence Dossiers, 40Q SOC 2 answer bank, GitHub Actions weekly gate, and 4-in-1 Apify Security MCP bridge. | [Get on Gumroad](https://havsoul.gumroad.com/l/devsecops-evidence-pack) |
 | 7 | [**AI Search (`llms.txt`) & Schema.org Live Page Auditor Pro**](https://havsoul.gumroad.com/l/ai-geo-schema-inspector-pro) | `$19` Personal / `$49` Team | **Live** — 100% offline Chrome MV3 extension (`connect-src 'none'`, EN/JA/DE) auditing JSON-LD/`@graph`, canonical/`noindex`, Meta/OG, H1-H6, image `alt` coverage, `llms.txt` drafts, and white-label client HTML/Markdown deliverables. | [Get on Gumroad](https://havsoul.gumroad.com/l/ai-geo-schema-inspector-pro) |
 | 8 | [**Competitor Changelog & API Release Radar Kit**](https://havsoul.gumroad.com/l/competitor-changelog-monitor-kit) | `$29` Solo / `$59` Agency | *Coming Soon (Storefront Rollout)* — Zero-dependency Python 3.9+ OpenAPI/Swagger semantic AST diff & GitHub Releases/RSS/Atom digest CLI, `$0/mo` GitHub Actions daily monitor, PMM/DevRel battlecards, and pre-wired Apify MCP bridge. | [Storefront Preview](https://havsoul.gumroad.com/l/competitor-changelog-monitor-kit) |
+| 13 | [**n8n B2B Compliance & Intelligence Automation Pack**](https://havsoul.gumroad.com/l/n8n-b2b-compliance-automation-pack) | `$49` Solo / `$99` Team | **New** — 6 production-hardened n8n & AI-Agent blueprints (SEC 8-K/13F Alert, OFAC KYB Screening, CISA KEV SLA, Tech Stack Outbound, API Changelog, Federal Grants) with `retryOnFail`, `continueErrorOutput`, and Apify PPE cost guardrails. | [Get on Gumroad](https://havsoul.gumroad.com/l/n8n-b2b-compliance-automation-pack) |
 
 ---
 
-## 4. Zero-Upload Privacy-First Free Web Suites (10 Live Sites)
+## 4. Zero-Upload Privacy-First Free Web Suites (11 Live Sites)
 
-All 10 static sites run **100% locally in browser memory** (`connect-src 'none'`, zero external CDNs, zero analytics trackers):
+All 11 static sites run **100% locally in browser memory** (`connect-src 'none'`, zero external CDNs, zero analytics trackers):
 
 1. [**DevPulse Tools**](https://allengoldon.github.io/devpulse-tools/) ([Source](https://github.com/allengoldon/devpulse-tools)) — E-commerce margin/VAT calculator (EN/JA/DE), CSV/TSV/JSON/Markdown table converter, local CSV quick auditor, and POSIX Cron & Regex lab.
 2. [**ZeroUpload Micro-Tools Hub**](https://allengoldon.github.io/zeroupload-micro-tools/) ([Source](https://github.com/allengoldon/zeroupload-micro-tools)) — 6 client-side suites: JSON/CSV/Diff, Cron simulator, Regex extractor, HTML5 Canvas Image/EXIF compressor, pure-JS PDF 1.4 builder/inspector, and Units/Timestamp/JWT decoder.
@@ -212,6 +246,7 @@ All 10 static sites run **100% locally in browser memory** (`connect-src 'none'`
 8. [**DevPulse OpenAPI Diff Studio**](https://allengoldon.github.io/openapi-diff-studio/) ([Source](https://github.com/allengoldon/openapi-diff-studio)) — Zero-upload OpenAPI 3.x / Swagger 2.0, JSON Schema & Webhook Payload breaking-change checker with `BREAKING-CHANGES.md` export.
 9. [**DevPulse JSON Schema, Zod & Pydantic Studio**](https://allengoldon.github.io/json-schema-zod-studio/) ([Source](https://github.com/allengoldon/json-schema-zod-studio)) — Zero-upload JSON & subset-YAML converter (JSON Schema Draft-2020-12, TypeScript, Zod, Pydantic v2) plus LLM context token cost & TOON compactness estimator.
 10. [**DevPulse CSP & Security Headers Studio**](https://allengoldon.github.io/csp-security-headers-studio/) ([Source](https://github.com/allengoldon/csp-security-headers-studio)) — Zero-upload interactive CSP policy builder & linter, HTTP Security Header A+–F grader (Nginx/Cloudflare/Vercel/Apache remediation), RFC 9116 `security.txt`, and 14-bot AI-crawler `robots.txt` generator.
+11. [**DevPulse n8n Workflow JSON Auditor Studio**](https://allengoldon.github.io/n8n-workflow-json-auditor-studio/) ([Source](https://github.com/allengoldon/n8n-workflow-json-auditor-studio)) — Zero-upload n8n node-graph linter, dangling-node & broken-connection detector, hardcoded secret/SSRF scanner, `retryOnFail` + `continueErrorOutput` resilience scorer (0–100), and Apify Pay-Per-Event monthly cost calculator.
 
 ---
 
