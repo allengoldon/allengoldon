@@ -13,6 +13,7 @@
 [![JSON Schema & Zod Studio](https://img.shields.io/badge/Schema_Studio-TS_%7C_Zod_%7C_Pydantic_%7C_TOON-0F766E?style=flat-square)](https://allengoldon.github.io/json-schema-zod-studio/)
 [![CSP & Security Studio](https://img.shields.io/badge/Security_Studio-CSP_%7C_Headers_A%2B--F_%7C_RFC9116-0F766E?style=flat-square)](https://allengoldon.github.io/csp-security-headers-studio/)
 [![n8n Auditor Studio](https://img.shields.io/badge/n8n_Auditor-Graph_%7C_Secrets_%7C_PPE-0F766E?style=flat-square)](https://allengoldon.github.io/n8n-workflow-json-auditor-studio/)
+[![SaaS SLA & Statuspage Studio](https://img.shields.io/badge/SLA_Studio-Budget_%7C_MTTR_%7C_Webhooks-0F766E?style=flat-square)](https://allengoldon.github.io/saas-sla-statuspage-studio/)
 [![External MCP Directories](https://img.shields.io/badge/External_MCP_Directories-21_Merged_Listings-2563EB?style=flat-square)](https://github.com/TensorBlock/awesome-mcp-servers)
 
 ---
@@ -22,9 +23,9 @@
 > **Save 60%+ vs. `$246+` standalone kits — $0 monthly SaaS fees.**  
 > [**DevPulse B2B Ops, GEO, DevSecOps & MCP All-Access Bundle**](https://havsoul.gumroad.com/l/devpulse-all-access-bundle) *(Storefront rollout — preview the 7 live individual packs below)* bundles the complete zero-dependency source code of **4 flagship B2B suites** (`OpsGuard Automation Pack`, `MCP Production Starter Kit`, `AI Search GEO/SEO Agency Kit`, `DevSecOps & Vendor KYB Evidence Pack`), the **Unified B2B Audit Runner CLI** (`GEO + DevSecOps + OpenAPI Diff` in one White-Label HTML/PDF executive brief), and an **All-10 Live Apify MCP Enterprise Bridge** for Claude Desktop, Cursor, and Windsurf.
 
-### Zero-Clone `uvx` Quick Start (All 17 `v0.1.0` MCPs — No Repo Clone Required)
+### Zero-Clone `uvx` Quick Start (All 19 `v0.1.0` MCPs — No Repo Clone Required)
 
-Run **any** of our 17 `v0.1.0` MCP servers directly from GitHub in one command (`uvx` or `pip install git+https://github.com/allengoldon/...`):
+Run **any** of our 19 `v0.1.0` MCP servers directly from GitHub in one command (`uvx` or `pip install git+https://github.com/allengoldon/...`):
 
 ```bash
 # 1. API Changelog & Breaking Monitor (stdio MCP)
@@ -77,15 +78,21 @@ uvx --from git+https://github.com/allengoldon/federal-register-rulemaking-radar-
 
 # 17. Website Tech Stack, Security Headers (A+-F) & AI Readiness MCP
 uvx --from git+https://github.com/allengoldon/website-tech-stack-headers-mcp website-tech-stack-headers-mcp --mcp
+
+# 18. Official Cloud, AI & SaaS Statuspage Outage & SLA Radar MCP
+uvx --from git+https://github.com/allengoldon/saas-ai-statuspage-incident-radar-mcp saas-ai-statuspage-incident-radar-mcp --mcp
+
+# 19. GitHub, npm, PyPI & deps.dev OSS Adoption & Health Radar MCP
+uvx --from git+https://github.com/allengoldon/github-repo-adoption-health-mcp github-repo-adoption-health-mcp --mcp
 ```
 
 Need a ready-to-paste config for **Claude Desktop**, **Cursor**, **Windsurf**, **VS Code**, or **Cline**? Use our free zero-upload [**DevPulse MCP Config Studio**](https://allengoldon.github.io/mcp-config-studio/).
 
 ---
 
-## 1. Apify Actors & Model Context Protocol (MCP) Servers (17 MCP Server Repos)
+## 1. Apify Actors & Model Context Protocol (MCP) Servers (19 MCP Server Repos)
 
-Every server ships with a **`v0.1.0` `pyproject.toml` (`uvx` / `pip` zero-clone install)** and runs as a **zero-dependency JSON-RPC 2.0 stdio MCP Server** for **Claude Desktop**, **Cursor**, **Windsurf**, **VS Code**, and **Cline** with `glama.json` verification metadata. **21 external MCP directory listings are merged** (13 in [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers) + 8 in [toolsdk-ai/toolsdk-mcp-registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry)), and **ten (10) servers are live today** as Pay-Per-Event Apify Actors (with Hosted Cloud MCP endpoints); seven additional specialized MCP servers are open-source `v0.1.0` releases rolling out to Apify Store.
+Every server ships with a **`v0.1.0` `pyproject.toml` (`uvx` / `pip` zero-clone install)** and runs as a **zero-dependency JSON-RPC 2.0 stdio MCP Server** for **Claude Desktop**, **Cursor**, **Windsurf**, **VS Code**, and **Cline** with `glama.json` verification metadata. **21 external MCP directory listings are merged** (13 in [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers) + 8 in [toolsdk-ai/toolsdk-mcp-registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry)), and **ten (10) servers are live today** as Pay-Per-Event Apify Actors (with Hosted Cloud MCP endpoints); nine additional specialized MCP servers are open-source `v0.1.0` releases rolling out to Apify Store.
 
 | # | MCP Server & Source | Apify Store & Hosted MCP | Exposed MCP Tools | Official Public Data Sources |
 | --- | --- | --- | --- | --- |
@@ -106,6 +113,8 @@ Every server ships with a **`v0.1.0` `pyproject.toml` (`uvx` / `pip` zero-clone 
 | 15 | [**OpenFDA Medical Device Recall, 510(k) & Drug Radar**](https://github.com/allengoldon/openfda-regulatory-radar-mcp) (`v0.1.0` · `uvx`) | [DevPulse Labs Store](https://apify.com/devpulse_labs) *(Store listing pending; uvx/stdio ready)* | `search_fda_regulatory_signals`, `lookup_510k_clearance`, `get_fda_regulatory_brief`, `list_openfda_sources` | Official OpenFDA JSON APIs (`api.fda.gov`) |
 | 16 | [**US Federal Register Rulemaking & EO Radar**](https://github.com/allengoldon/federal-register-rulemaking-radar-mcp) (`v0.1.0` · `uvx`) | [DevPulse Labs Store](https://apify.com/devpulse_labs) *(Store listing pending; uvx/stdio ready)* | `search_federal_register`, `lookup_federal_register_document`, `list_federal_register_agencies`, `get_federal_register_brief`, `list_federal_register_sources` | US Federal Register API v1 (`federalregister.gov`) |
 | 17 | [**Website Tech Stack, Security Headers (A+-F) & AI Readiness**](https://github.com/allengoldon/website-tech-stack-headers-mcp) (`v0.1.0` · `uvx`) | [DevPulse Labs Store](https://apify.com/devpulse_labs) *(Store listing pending; uvx/stdio ready)* | `fingerprint_websites`, `audit_security_headers`, `check_ai_agent_readiness`, `get_tech_stack_audit_brief`, `list_tech_signatures` | Direct HTTP/HTML/TLS Sockets, `/llms.txt`, `/robots.txt`, JSON-LD |
+| 18 | [**SaaS & AI Statuspage Outage & SLA Radar**](https://github.com/allengoldon/saas-ai-statuspage-incident-radar-mcp) (`v0.1.0` · `uvx`) | [DevPulse Labs Store](https://apify.com/devpulse_labs) *(Store listing pending; uvx/stdio ready)* | `analyze_saas_status_health`, `lookup_vendor_status`, `check_custom_statuspage_url`, `get_saas_incident_brief`, `list_curated_statuspage_vendors` | Official Statuspage v2 JSON (`/api/v2/summary.json`, `/api/v2/incidents.json`) |
+| 19 | [**GitHub, npm, PyPI & deps.dev OSS Adoption Radar**](https://github.com/allengoldon/github-repo-adoption-health-mcp) (`v0.1.0` · `uvx`) | [DevPulse Labs Store](https://apify.com/devpulse_labs) *(Store listing pending; uvx/stdio ready)* | `analyze_oss_adoption_health`, `lookup_repo_traction`, `lookup_package_downloads`, `get_oss_adoption_brief`, `list_oss_telemetry_sources` | GitHub REST API, npm Registry/Downloads, PyPI/pypistats.org, Google deps.dev v3alpha |
 
 ---
 
@@ -134,9 +143,9 @@ Connect all 10 live Apify Store Actors directly in **Claude Desktop** (`claude_d
 }
 ```
 
-### Option B — Local Zero-Clone `uvx` Stdio MCP (All 17 `v0.1.0` Servers, No API Keys Required)
+### Option B — Local Zero-Clone `uvx` Stdio MCP (All 19 `v0.1.0` Servers, No API Keys Required)
 
-Run any of the 17 `v0.1.0` MCP servers in `claude_desktop_config.json` / `.cursor/mcp.json` directly via `uvx --from git+https://github.com/allengoldon/...` with zero manual cloning and Python 3.9+ standard library only:
+Run any of the 19 `v0.1.0` MCP servers in `claude_desktop_config.json` / `.cursor/mcp.json` directly via `uvx --from git+https://github.com/allengoldon/...` with zero manual cloning and Python 3.9+ standard library only:
 
 ```json
 {
@@ -208,6 +217,14 @@ Run any of the 17 `v0.1.0` MCP servers in `claude_desktop_config.json` / `.curso
     "website-tech-stack-headers": {
       "command": "uvx",
       "args": ["--from", "git+https://github.com/allengoldon/website-tech-stack-headers-mcp", "website-tech-stack-headers-mcp", "--mcp"]
+    },
+    "saas-ai-statuspage-incident-radar": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/allengoldon/saas-ai-statuspage-incident-radar-mcp", "saas-ai-statuspage-incident-radar-mcp", "--mcp"]
+    },
+    "github-repo-adoption-health": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/allengoldon/github-repo-adoption-health-mcp", "github-repo-adoption-health-mcp", "--mcp"]
     }
   }
 }
@@ -232,9 +249,9 @@ Run any of the 17 `v0.1.0` MCP servers in `claude_desktop_config.json` / `.curso
 
 ---
 
-## 4. Zero-Upload Privacy-First Free Web Suites (11 Live Sites)
+## 4. Zero-Upload Privacy-First Free Web Suites (12 Live Sites)
 
-All 11 static sites run **100% locally in browser memory** (`connect-src 'none'`, zero external CDNs, zero analytics trackers):
+All 12 static sites run **100% locally in browser memory** (`connect-src 'none'`, zero external CDNs, zero analytics trackers):
 
 1. [**DevPulse Tools**](https://allengoldon.github.io/devpulse-tools/) ([Source](https://github.com/allengoldon/devpulse-tools)) — E-commerce margin/VAT calculator (EN/JA/DE), CSV/TSV/JSON/Markdown table converter, local CSV quick auditor, and POSIX Cron & Regex lab.
 2. [**ZeroUpload Micro-Tools Hub**](https://allengoldon.github.io/zeroupload-micro-tools/) ([Source](https://github.com/allengoldon/zeroupload-micro-tools)) — 6 client-side suites: JSON/CSV/Diff, Cron simulator, Regex extractor, HTML5 Canvas Image/EXIF compressor, pure-JS PDF 1.4 builder/inspector, and Units/Timestamp/JWT decoder.
@@ -247,6 +264,7 @@ All 11 static sites run **100% locally in browser memory** (`connect-src 'none'`
 9. [**DevPulse JSON Schema, Zod & Pydantic Studio**](https://allengoldon.github.io/json-schema-zod-studio/) ([Source](https://github.com/allengoldon/json-schema-zod-studio)) — Zero-upload JSON & subset-YAML converter (JSON Schema Draft-2020-12, TypeScript, Zod, Pydantic v2) plus LLM context token cost & TOON compactness estimator.
 10. [**DevPulse CSP & Security Headers Studio**](https://allengoldon.github.io/csp-security-headers-studio/) ([Source](https://github.com/allengoldon/csp-security-headers-studio)) — Zero-upload interactive CSP policy builder & linter, HTTP Security Header A+–F grader (Nginx/Cloudflare/Vercel/Apache remediation), RFC 9116 `security.txt`, and 14-bot AI-crawler `robots.txt` generator.
 11. [**DevPulse n8n Workflow JSON Auditor Studio**](https://allengoldon.github.io/n8n-workflow-json-auditor-studio/) ([Source](https://github.com/allengoldon/n8n-workflow-json-auditor-studio)) — Zero-upload n8n node-graph linter, dangling-node & broken-connection detector, hardcoded secret/SSRF scanner, `retryOnFail` + `continueErrorOutput` resilience scorer (0–100), and Apify Pay-Per-Event monthly cost calculator.
+12. [**DevPulse SaaS SLA & Statuspage Studio**](https://allengoldon.github.io/saas-sla-statuspage-studio/) ([Source](https://github.com/allengoldon/saas-sla-statuspage-studio)) — Zero-upload 99.0%–99.999% SLA error-budget & burn-rate calculator, incident timeline MTTR/MTBF & blameless `POSTMORTEM.md` generator, and Statuspage v2 / Slack Block Kit / PagerDuty webhook JSON validator.
 
 ---
 
