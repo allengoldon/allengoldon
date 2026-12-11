@@ -17,6 +17,7 @@
 [![LLM FinOps Studio](https://img.shields.io/badge/LLM_FinOps-Token_Cost_%7C_Caching_%7C_10M_TCO-0F766E?style=flat-square)](https://allengoldon.github.io/llm-pricing-finops-calculator/)
 [![E-Invoice Studio](https://img.shields.io/badge/E--Invoice_Studio-XRechnung_%7C_EN16931_%7C_JP_T--Num-0F766E?style=flat-square)](https://allengoldon.github.io/eu-de-jp-einvoice-validator-studio/)
 [![MCP Client Sandbox](https://img.shields.io/badge/MCP_Sandbox-JSON--RPC_2.0_%7C_18_Live_Apify-0F766E?style=flat-square)](https://allengoldon.github.io/mcp-client-sandbox-tester/)
+[![PR Gate Studio](https://img.shields.io/badge/PR_Gate_Studio-A%2B--F_%7C_Workflow_YAML-0F766E?style=flat-square)](https://allengoldon.github.io/mcp-github-action-pr-gate-studio/)
 [![AI-Ready PR Gate](https://img.shields.io/badge/GitHub_Action-devpulse--ai--ready--pr--gate-2563EB?style=flat-square)](https://github.com/allengoldon/devpulse-ai-ready-pr-gate)
 [![External MCP Directories](https://img.shields.io/badge/External_MCP_Directories-21_Merged_Listings-2563EB?style=flat-square)](https://github.com/TensorBlock/awesome-mcp-servers)
 
@@ -29,11 +30,11 @@
 
 ### CI/CD Spotlight — DevPulse AI-Ready PR Gate (`allengoldon/devpulse-ai-ready-pr-gate@v1`)
 
-> **Zero-dependency Python 3.9+ reusable GitHub Composite Action** ([GitHub Repo](https://github.com/allengoldon/devpulse-ai-ready-pr-gate)) — runs deterministic offline OpenAPI 3.x / Swagger 2.0 breaking-change diffs, CSP & HTTP Security Header `A+`–`F` grading, AI Readiness (`llms.txt` & 14-bot `robots.txt`) checks, and hardcoded secret/SSRF scanning on every pull request.
+> **Zero-dependency Python 3.9+ reusable GitHub Composite Action** ([GitHub Repo](https://github.com/allengoldon/devpulse-ai-ready-pr-gate) · [Interactive Studio](https://allengoldon.github.io/mcp-github-action-pr-gate-studio/)) — runs deterministic offline OpenAPI 3.x / Swagger 2.0 breaking-change diffs, CSP & HTTP Security Header `A+`–`F` grading, AI Readiness (`llms.txt` & 14-bot `robots.txt`) checks, and hardcoded secret/SSRF scanning on every pull request.
 
-### Zero-Clone `uvx` Quick Start (All 22 `v0.1.0` MCPs — No Repo Clone Required)
+### Zero-Clone `uvx` Quick Start (All 23 `v0.1.0` MCPs — No Repo Clone Required)
 
-Run **any** of our 22 `v0.1.0` MCP servers directly from GitHub in one command (`uvx` or `pip install git+https://github.com/allengoldon/...`):
+Run **any** of our 23 `v0.1.0` MCP servers directly from GitHub in one command (`uvx` or `pip install git+https://github.com/allengoldon/...`):
 
 ```bash
 # 1. API Changelog & Breaking Monitor (stdio MCP)
@@ -101,15 +102,18 @@ uvx --from git+https://github.com/allengoldon/worldbank-macro-fx-country-radar-m
 
 # 22. Zero-CAPTCHA Academic Papers, Citations & Funder Radar MCP (OpenAlex + Crossref)
 uvx --from git+https://github.com/allengoldon/scholarly-openalex-crossref-radar-mcp scholarly-openalex-crossref-radar-mcp --mcp
+
+# 23. IANA/RIR RDAP + RIPEstat ASN/RPKI & Google DNS KYB Trust Radar MCP
+uvx --from git+https://github.com/allengoldon/rdap-asn-bgp-whois-radar-mcp rdap-asn-bgp-whois-radar-mcp --mcp
 ```
 
 Need a ready-to-paste JSON-RPC 2.0 payload, `curl` Streamable HTTP command, or `.vscode/mcp.json` / Claude / Cursor / Windsurf config? Use our free zero-upload [**DevPulse MCP Client Sandbox & JSON-RPC Tester**](https://allengoldon.github.io/mcp-client-sandbox-tester/) or [**DevPulse MCP Config Studio**](https://allengoldon.github.io/mcp-config-studio/).
 
 ---
 
-## 1. Apify Actors & Model Context Protocol (MCP) Servers (18 Live on Apify · 22 MCP Server Repos)
+## 1. Apify Actors & Model Context Protocol (MCP) Servers (18 Live on Apify · 23 MCP Server Repos)
 
-Every server ships with a **`v0.1.0` `pyproject.toml` (`uvx` / `pip` zero-clone install)** and runs as a **zero-dependency JSON-RPC 2.0 stdio MCP Server** for **Claude Desktop**, **Cursor**, **Windsurf**, **VS Code**, and **Cline** with `glama.json` verification metadata. **21 external MCP directory listings are merged** (13 in [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers) + 8 in [toolsdk-ai/toolsdk-mcp-registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry)), and **eighteen (18) servers are LIVE today** as Pay-Per-Event Apify Actors (with Hosted Cloud MCP endpoints); four additional specialized MCP servers are open-source `v0.1.0` releases pending Apify Store rollout.
+Every server ships with a **`v0.1.0` `pyproject.toml` (`uvx` / `pip` zero-clone install)** and runs as a **zero-dependency JSON-RPC 2.0 stdio MCP Server** for **Claude Desktop**, **Cursor**, **Windsurf**, **VS Code**, and **Cline** with `glama.json` verification metadata. **21 external MCP directory listings are merged** (13 in [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers) + 8 in [toolsdk-ai/toolsdk-mcp-registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry)), and **eighteen (18) servers are LIVE today** as Pay-Per-Event Apify Actors (with Hosted Cloud MCP endpoints); five additional specialized MCP servers are open-source `v0.1.0` releases pending Apify Store rollout.
 
 | # | MCP Server & Source | Apify Store & Hosted MCP | Exposed MCP Tools | Official Public Data Sources |
 | --- | --- | --- | --- | --- |
@@ -135,6 +139,7 @@ Every server ships with a **`v0.1.0` `pyproject.toml` (`uvx` / `pip` zero-clone 
 | 20 | [**LLM API Pricing, Context & FinOps Radar**](https://github.com/allengoldon/llm-api-pricing-context-radar-mcp) (`v0.1.0` · `uvx` · **New Live**) | [Apify Store](https://apify.com/devpulse_labs/llm-api-pricing-context-radar-mcp) · [Hosted MCP](https://mcp.apify.com/?actors=devpulse_labs/llm-api-pricing-context-radar-mcp) | `analyze_llm_pricing_radar`, `lookup_model_pricing`, `estimate_monthly_workload_cost`, `get_llm_pricing_brief`, `list_pricing_radar_sources` | OpenRouter `/api/v1/models`, LiteLLM `model_prices_and_context_window.json` |
 | 21 | [**World Bank Macro & ECB FX Market-Sizing Radar**](https://github.com/allengoldon/worldbank-macro-fx-country-radar-mcp) (`v0.1.0` · `uvx`) | [DevPulse Labs Store](https://apify.com/devpulse_labs) *(Store listing pending; uvx/stdio ready)* | `analyze_country_macro_markets`, `get_country_macro_profile`, `get_ecb_fx_rates_and_volatility`, `get_macro_market_brief`, `list_macro_radar_sources` | World Bank `/v2/`, Frankfurter ECB FX `/v1/`, REST Countries `/v3.1/` |
 | 22 | [**Scholarly Papers, Citations & Funder Radar**](https://github.com/allengoldon/scholarly-openalex-crossref-radar-mcp) (`v0.1.0` · `uvx`) | [DevPulse Labs Store](https://apify.com/devpulse_labs) *(Store listing pending; uvx/stdio ready)* | `search_scholarly_papers`, `lookup_doi_citation_funder`, `search_openalex_entities`, `get_scholarly_research_brief`, `list_scholarly_radar_sources` | OpenAlex (`/works`, `/authors`, `/institutions`, `/funders`), Crossref `/works` |
+| 23 | [**RDAP, ASN, BGP & WHOIS Trust Radar**](https://github.com/allengoldon/rdap-asn-bgp-whois-radar-mcp) (`v0.1.0` · `uvx`) | [DevPulse Labs Store](https://apify.com/devpulse_labs) *(Store listing pending; uvx/stdio ready)* | `analyze_rdap_asn_targets`, `inspect_domain_kyb_trust`, `inspect_ip_or_asn_rpki`, `get_rdap_asn_brief`, `list_rdap_asn_sources` | IANA/RIR RDAP (`rdap.org`), RIPEstat (`network-info`, `rpki-validation`), Google DNS |
 
 ---
 
@@ -163,9 +168,9 @@ Connect all 18 live Apify Store Actors directly in **Claude Desktop** (`claude_d
 }
 ```
 
-### Option B — Local Zero-Clone `uvx` Stdio MCP (All 22 `v0.1.0` Servers, No API Keys Required)
+### Option B — Local Zero-Clone `uvx` Stdio MCP (All 23 `v0.1.0` Servers, No API Keys Required)
 
-Run any of the 22 `v0.1.0` MCP servers in `claude_desktop_config.json` / `.cursor/mcp.json` directly via `uvx --from git+https://github.com/allengoldon/...` with zero manual cloning and Python 3.9+ standard library only:
+Run any of the 23 `v0.1.0` MCP servers in `claude_desktop_config.json` / `.cursor/mcp.json` directly via `uvx --from git+https://github.com/allengoldon/...` with zero manual cloning and Python 3.9+ standard library only:
 
 ```json
 {
@@ -257,6 +262,10 @@ Run any of the 22 `v0.1.0` MCP servers in `claude_desktop_config.json` / `.curso
     "scholarly-openalex-crossref-radar": {
       "command": "uvx",
       "args": ["--from", "git+https://github.com/allengoldon/scholarly-openalex-crossref-radar-mcp", "scholarly-openalex-crossref-radar-mcp", "--mcp"]
+    },
+    "rdap-asn-bgp-whois-radar": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/allengoldon/rdap-asn-bgp-whois-radar-mcp", "rdap-asn-bgp-whois-radar-mcp", "--mcp"]
     }
   }
 }
@@ -264,11 +273,13 @@ Run any of the 22 `v0.1.0` MCP servers in `claude_desktop_config.json` / `.curso
 
 ---
 
-## 3. Production Kits, Automation Packs & Chrome Pro Tools (9 Live Gumroad Products + 1 Upcoming)
+## 3. Production Kits, Automation Packs & Chrome Pro Tools (11 Live Gumroad Products + 1 Upcoming)
 
 | # | Product | Pricing | Status & What It Solves | Access |
 | --- | --- | --- | --- | --- |
 | 9 | [**DevPulse B2B Ops, GEO, DevSecOps & MCP All-Access Bundle**](https://havsoul.gumroad.com/l/devpulse-all-access-bundle) *(Featured Anchor)* | **`$99` Solo / `$149` Agency Unlimited** *(Save 60%+)* | **LIVE!** — Combines all 4 flagship B2B kits (`OpsGuard`, `MCP Starter Kit`, `AI GEO Agency Kit`, `DevSecOps Evidence Pack`) + Unified B2B Audit Runner CLI + All-18 Live Apify MCP Enterprise Bridge. | [Get on Gumroad](https://havsoul.gumroad.com/l/devpulse-all-access-bundle) |
+| 17 | [**DevPulse Guardian Pro**](https://havsoul.gumroad.com/l/devpulse-mcp-openapi-guardian-pro) | `$29` Solo / `$59` Team | **LIVE!** — Offline B2B guardian suite combining OpenAPI 3.x breaking-change guardrails, CSP & HTTP security header `A+`–`F` remediation packs, MCP server security templates, and white-label PR audit dossiers. | [Get on Gumroad](https://havsoul.gumroad.com/l/devpulse-mcp-openapi-guardian-pro) |
+| 15 | [**AI Engineering FinOps & Provider SLA Control Pack**](https://havsoul.gumroad.com/l/ai-finops-provider-sla-control-pack) | `$39` Solo / `$79` Team | **LIVE!** — Deterministic LLM token-cost governance, prompt-caching & Batch API ROI modeling, Statuspage v2 provider SLA scoring, and CI cost-gate automation. | [Get on Gumroad](https://havsoul.gumroad.com/l/ai-finops-provider-sla-control-pack) |
 | 13 | [**n8n B2B Compliance & Intelligence Automation Pack**](https://havsoul.gumroad.com/l/n8n-b2b-compliance-automation-pack) | `$49` Solo / `$99` Team | **LIVE!** — 6 production-hardened n8n & AI-Agent blueprints (SEC 8-K/13F Alert, OFAC KYB Screening, CISA KEV SLA, Tech Stack Outbound, API Changelog, Federal Grants) with `retryOnFail`, `continueErrorOutput`, and Apify PPE cost guardrails. | [Get on Gumroad](https://havsoul.gumroad.com/l/n8n-b2b-compliance-automation-pack) |
 | 1 | [**OpsGuard Automation Pack (n8n & Make)**](https://havsoul.gumroad.com/l/opsguard-automation-pack) | `$29 / $49 / $79` one-time | **Live** — 8 production-grade blueprints for invoice/payout reconciliation, lead deduplication & ICP routing, uptime/SSL anti-flap alerting, and AI Ops PII redaction + USD budget caps (with Python CLI validator). | [Get on Gumroad](https://havsoul.gumroad.com/l/opsguard-automation-pack) |
 | 2 | [**Local CSV & Invoice Instant Auditor Pro**](https://havsoul.gumroad.com/l/local-csv-invoice-auditor-pro) | `$29` Pro / `$79` Team | **Live** — 100% offline auditing for supplier invoices, Shopify/Stripe payouts, and bank CSVs — flags duplicate rows, column mismatches, negative anomalies, and formula injection without uploading files. | [Get on Gumroad](https://havsoul.gumroad.com/l/local-csv-invoice-auditor-pro) |
@@ -281,11 +292,11 @@ Run any of the 22 `v0.1.0` MCP servers in `claude_desktop_config.json` / `.curso
 
 ---
 
-## 4. Open-Source CI/CD & Zero-Upload Privacy-First Free Web Suites (15 Live Sites + GitHub Action)
+## 4. Open-Source CI/CD & Zero-Upload Privacy-First Free Web Suites (16 Live Sites + GitHub Action)
 
 - [**DevPulse AI-Ready PR Gate (`allengoldon/devpulse-ai-ready-pr-gate@v1`)**](https://github.com/allengoldon/devpulse-ai-ready-pr-gate) — Zero-dependency Python 3.9+ GitHub Composite Action checking OpenAPI 3.x / Swagger 2.0 breaking changes, CSP & HTTP Security Headers (`A+`–`F`), AI Readiness (`llms.txt` & 14-bot `robots.txt`), and hardcoded secrets/SSRF risks on every PR.
 
-All 15 static sites run **100% locally in browser memory** (`connect-src 'none'`, zero external CDNs, zero analytics trackers):
+All 16 static sites run **100% locally in browser memory** (`connect-src 'none'`, zero external CDNs, zero analytics trackers):
 
 1. [**DevPulse Tools**](https://allengoldon.github.io/devpulse-tools/) ([Source](https://github.com/allengoldon/devpulse-tools)) — E-commerce margin/VAT calculator (EN/JA/DE), CSV/TSV/JSON/Markdown table converter, local CSV quick auditor, and POSIX Cron & Regex lab.
 2. [**ZeroUpload Micro-Tools Hub**](https://allengoldon.github.io/zeroupload-micro-tools/) ([Source](https://github.com/allengoldon/zeroupload-micro-tools)) — 6 client-side suites: JSON/CSV/Diff, Cron simulator, Regex extractor, HTML5 Canvas Image/EXIF compressor, pure-JS PDF 1.4 builder/inspector, and Units/Timestamp/JWT decoder.
@@ -301,7 +312,8 @@ All 15 static sites run **100% locally in browser memory** (`connect-src 'none'`
 12. [**DevPulse SaaS SLA & Statuspage Studio**](https://allengoldon.github.io/saas-sla-statuspage-studio/) ([Source](https://github.com/allengoldon/saas-sla-statuspage-studio)) — Zero-upload 99.0%–99.999% SLA error-budget & burn-rate calculator, incident timeline MTTR/MTBF & blameless `POSTMORTEM.md` generator, and Statuspage v2 / Slack Block Kit / PagerDuty webhook JSON validator.
 13. [**DevPulse LLM Pricing & FinOps Calculator Studio**](https://allengoldon.github.io/llm-pricing-finops-calculator/) ([Source](https://github.com/allengoldon/llm-pricing-finops-calculator)) — Zero-upload 14-model token cost comparator (GPT-4o/4.1/o3-mini, Claude 4, Gemini 2.5, DeepSeek V3/R1, Llama 4 & Qwen), Prompt Caching hit-rate & 50% Batch API ROI simulator, and RAG context window + monthly 10K–10M request TCO estimator exporting CSV & CFO Markdown Briefs.
 14. [**DevPulse EU/DE & JP E-Invoice Compliance Studio**](https://allengoldon.github.io/eu-de-jp-einvoice-validator-studio/) ([Source](https://github.com/allengoldon/eu-de-jp-einvoice-validator-studio)) — Zero-upload EN/DE/JA compliance suite for Germany 2025–2026 B2B E-Rechnung (XRechnung 3.0 & Peppol BIS 3.0 UBL/CII XML EN 16931 math, Leitweg-ID Mod 97-10, USt-IdNr DE+9 Mod 11,10) and Japan Qualified Invoice System (`T` + 13-digit NTA check digit & 10%/8% single-rounding-per-rate auditor) exporting Markdown & JSON audit reports.
-15. [**DevPulse MCP Client Sandbox & JSON-RPC Tester**](https://allengoldon.github.io/mcp-client-sandbox-tester/) ([Source](https://github.com/allengoldon/mcp-client-sandbox-tester)) — Zero-upload interactive MCP JSON-RPC 2.0 request builder (`initialize`, `tools/list`, `tools/call`), Streamable HTTP `curl` & `uvx` stdio pipe generator, `.vscode/mcp.json` / Claude / Cursor / Windsurf / Cline config exporter, and 18 live Apify Hosted MCP + 22 `uvx` launcher (`connect-src 'none'`).
+15. [**DevPulse MCP Client Sandbox & JSON-RPC Tester**](https://allengoldon.github.io/mcp-client-sandbox-tester/) ([Source](https://github.com/allengoldon/mcp-client-sandbox-tester)) — Zero-upload interactive MCP JSON-RPC 2.0 request builder (`initialize`, `tools/list`, `tools/call`), Streamable HTTP `curl` & `uvx` stdio pipe generator, `.vscode/mcp.json` / Claude / Cursor / Windsurf / Cline config exporter, and 18 live Apify Hosted MCP + 23 `uvx` launcher (`connect-src 'none'`).
+16. [**DevPulse AI-Ready PR Gate Studio**](https://allengoldon.github.io/mcp-github-action-pr-gate-studio/) ([Source](https://github.com/allengoldon/mcp-github-action-pr-gate-studio)) — Zero-upload browser CI readiness scorer (`A+`–`F`) for OpenAPI 3.x / Swagger 2.0 specs, CSP & HTTP security headers (`_headers`, `vercel.json`), `llms.txt` & 14-bot `robots.txt`, and secret/SSRF snippets, with 1-click `.github/workflows/ai-ready-pr-gate.yml` export for `allengoldon/devpulse-ai-ready-pr-gate@v1` (`connect-src 'none'`).
 
 ---
 
