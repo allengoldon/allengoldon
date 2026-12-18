@@ -3,14 +3,15 @@
 > **Zero-browser public intelligence for AI agents, and 100% client-side utilities for operators.**  
 > Built with standard-library Python, SSRF-hardened networking, strict zero-PII boundaries, and browser-only Web/Canvas execution.
 
-[![Apify Store Publisher](https://img.shields.io/badge/Apify_Store-18_Live_Actors-00A854?style=flat-square)](https://apify.com/devpulse_labs)
+[![Apify Store Publisher](https://img.shields.io/badge/Apify_Store-23_Live_Actors-00A854?style=flat-square)](https://apify.com/devpulse_labs)
+[![Official MCP Registry](https://img.shields.io/badge/Official_MCP_Registry-23_Live-2563EB?style=flat-square)](https://allengoldon.github.io/)
 [![MCP Protocol](https://img.shields.io/badge/MCP_Servers-24_uvx_Repos-2563EB?style=flat-square)](https://modelcontextprotocol.io/)
 [![Gumroad Storefront](https://img.shields.io/badge/Gumroad-13_Live_Kits-FF90E8?style=flat-square)](https://havsoul.gumroad.com/)
 [![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-2_Live_Extensions-0F766E?style=flat-square)](https://chromewebstore.google.com/detail/oihceabclgljfcekfmjddbachfbaefff)
-[![Free Web Suites](https://img.shields.io/badge/GitHub_Pages-16_Zero--Upload_Suites-0F766E?style=flat-square)](https://allengoldon.github.io/devpulse-tools/)
-[![AI-Ready PR Gate](https://img.shields.io/badge/GitHub_Action-devpulse--ai--ready--pr--gate-2563EB?style=flat-square)](https://github.com/allengoldon/devpulse-ai-ready-pr-gate)
+[![Free Web Suites](https://img.shields.io/badge/GitHub_Pages-17_Zero--Upload_Suites-0F766E?style=flat-square)](https://allengoldon.github.io/)
+[![AI-Ready PR Gate](https://img.shields.io/badge/GitHub_Marketplace-AI--Ready_PR_Gate-2563EB?style=flat-square)](https://github.com/marketplace/actions/devpulse-ai-ready-pr-gate)
 [![External MCP Directories](https://img.shields.io/badge/External_MCP_Directories-21_Merged_Listings-2563EB?style=flat-square)](https://github.com/TensorBlock/awesome-mcp-servers)
-[![MCP Client Sandbox](https://img.shields.io/badge/MCP_Sandbox-JSON--RPC_2.0_%7C_18_Live_Apify-0F766E?style=flat-square)](https://allengoldon.github.io/mcp-client-sandbox-tester/)
+[![MCP Client Sandbox](https://img.shields.io/badge/MCP_Sandbox-JSON--RPC_2.0_%7C_23_Live_Apify-0F766E?style=flat-square)](https://allengoldon.github.io/mcp-client-sandbox-tester/)
 [![PR Gate Studio](https://img.shields.io/badge/PR_Gate_Studio-A%2B--F_%7C_Workflow_YAML-0F766E?style=flat-square)](https://allengoldon.github.io/mcp-github-action-pr-gate-studio/)
 
 ---
@@ -18,11 +19,23 @@
 ### Flagship B2B Spotlight — DevPulse All-Access Bundle (`$99` Solo / `$149` Agency Unlimited) · LIVE!
 
 > **Save 60%+ vs. `$246+` standalone kits — $0 monthly SaaS fees.**  
-> [**DevPulse B2B Ops, GEO, DevSecOps & MCP All-Access Bundle**](https://havsoul.gumroad.com/l/devpulse-all-access-bundle) **(`LIVE!` on Gumroad)** bundles the complete zero-dependency source code of flagship B2B engineering suites (`OpsGuard Automation Pack`, `MCP Production Starter Kit`, `AI Search GEO/SEO Agency Kit`, `DevSecOps & Vendor KYB Evidence Pack`), the **Unified B2B Audit Runner CLI** (`GEO + DevSecOps + OpenAPI Diff` in one White-Label HTML/PDF executive brief), and an **All-18 Live Apify MCP Enterprise Bridge** for Claude Desktop, Cursor, Windsurf, and VS Code.
+> [**DevPulse B2B Ops, GEO, DevSecOps & MCP All-Access Bundle**](https://havsoul.gumroad.com/l/devpulse-all-access-bundle) **(`LIVE!` on Gumroad)** bundles the complete zero-dependency source code of flagship B2B engineering suites (`OpsGuard Automation Pack`, `MCP Production Starter Kit`, `AI Search GEO/SEO Agency Kit`, `DevSecOps & Vendor KYB Evidence Pack`), the **Unified B2B Audit Runner CLI** (`GEO + DevSecOps + OpenAPI Diff` in one White-Label HTML/PDF executive brief), and an **All-23 Live Apify MCP Enterprise Bridge** for Claude Desktop, Cursor, Windsurf, and VS Code.
+
+### Interactive Live White-Label B2B Deliverable Previews (Try `Cmd/Ctrl+P` → PDF Before Buying)
+
+Inspect real sanitized HTML/PDF outputs generated directly by our offline Python 3.9+ commercial kits (zero SaaS subscription, one-time source buyout):
+
+| Commercial Kit | Live Interactive Preview | Gumroad Checkout |
+| --- | --- | --- |
+| **DevSecOps & Vendor KYB Evidence Pack (v1.1)** — Container SBOM + CISA KEV 4-Tier SLA + 40-Q SOC 2 Bank | [**Open Live Dossier Preview**](https://allengoldon.github.io/previews/devsecops-compliance-dossier.html) | [**`$29` Solo / `$59` Team**](https://havsoul.gumroad.com/l/devsecops-evidence-pack) |
+| **AI Search (`llms.txt`) & GEO Agency Delivery Kit** — 0–100 AI Readiness, 14-Bot `robots.txt` & TLS Scorecard | [**Open Live Agency Report**](https://allengoldon.github.io/previews/ai-geo-agency-audit-report.html) | [**`$29` Solo / `$59` Agency**](https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit) |
+| **AI Engineering FinOps & Provider SLA Control Pack** — 22.9× Token Cost Spread, Caching ROI & SLA Matrix | [**Open Live CFO Dossier**](https://allengoldon.github.io/previews/ai-finops-cfo-sla-dossier.html) | [**`$39` Solo / `$79` Team**](https://havsoul.gumroad.com/l/ai-finops-provider-sla-control-pack) |
+| **EU XRechnung EN 16931 & Japan T-Number E-Invoice Kit** — Batch UBL/CII XML, Leitweg-ID & T+13 Audit Ledger | [**Open Live E-Invoice Audit**](https://allengoldon.github.io/previews/eu-xrechnung-jp-einvoice-audit.html) | [**`$39` Solo / `$79` Team**](https://havsoul.gumroad.com/l/eu-xrechnung-japan-einvoice-compliance-pack) |
+| **US Regulatory SEC EDGAR, Federal Register & OFAC Pack** — Executive 8-K/XBRL, Rulemaking & KYB Brief | [**Open Live RegTech Brief**](https://allengoldon.github.io/previews/us-regulatory-sec-federal-register-dossier.html) | [**`$49` Solo / `$99` Team**](https://havsoul.gumroad.com/l/us-regulatory-sec-federal-register-pack) |
 
 ### CI/CD & Browser Extension Spotlights
 
-- **GitHub Composite Action:** [**`allengoldon/devpulse-ai-ready-pr-gate@v1`**](https://github.com/allengoldon/devpulse-ai-ready-pr-gate) ([Interactive Studio](https://allengoldon.github.io/mcp-github-action-pr-gate-studio/)) — Zero-dependency Python 3.9+ PR gate checking OpenAPI 3.x / Swagger 2.0 breaking changes, CSP & HTTP Security Headers (`A+`–`F`), AI Readiness (`llms.txt` & 14-bot `robots.txt`), and hardcoded secrets/SSRF risks.
+- **GitHub Marketplace Action:** [**`allengoldon/devpulse-ai-ready-pr-gate@v1`**](https://github.com/marketplace/actions/devpulse-ai-ready-pr-gate) ([Source Repo](https://github.com/allengoldon/devpulse-ai-ready-pr-gate) · [Interactive Studio](https://allengoldon.github.io/mcp-github-action-pr-gate-studio/)) — Zero-dependency Python 3.9+ PR gate checking OpenAPI 3.x / Swagger 2.0 breaking changes, CSP & HTTP Security Headers (`A+`–`F`), AI Readiness (`llms.txt` & 14-bot `robots.txt`), and hardcoded secrets/SSRF risks.
 - **2 Live Chrome Web Store Extensions (`connect-src 'none'`):**
   - [**Local CSV & Invoice Instant Auditor**](https://chromewebstore.google.com/detail/oihceabclgljfcekfmjddbachfbaefff) ([Privacy Policy](https://allengoldon.github.io/devpulse-tools/privacy/local-csv-invoice-auditor.html)) — Offline side-panel spreadsheet & payout anomaly detector.
   - [**Web Table & Docs Clipper**](https://chromewebstore.google.com/detail/iabcpmmggiiejbmjjgjikamngcgpbdko) ([Privacy Policy](https://allengoldon.github.io/devpulse-tools/privacy/web-table-docs-clipper.html)) — Active-tab HTML table (`colspan`/`rowspan`) & docs extractor to Markdown, JSON, and UTF-8 CSV.
