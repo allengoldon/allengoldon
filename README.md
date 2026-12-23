@@ -33,6 +33,10 @@ Inspect real sanitized HTML/PDF outputs generated directly by our offline Python
 | **EU XRechnung EN 16931 & Japan T-Number E-Invoice Kit** — Batch UBL/CII XML, Leitweg-ID & T+13 Audit Ledger | [**Open Live E-Invoice Audit**](https://allengoldon.github.io/previews/eu-xrechnung-jp-einvoice-audit.html) | [**`$39` Solo / `$79` Team**](https://havsoul.gumroad.com/l/eu-xrechnung-japan-einvoice-compliance-pack) |
 | **US Regulatory SEC EDGAR, Federal Register & OFAC Pack** — Executive 8-K/XBRL, Rulemaking & KYB Brief | [**Open Live RegTech Brief**](https://allengoldon.github.io/previews/us-regulatory-sec-federal-register-dossier.html) | [**`$49` Solo / `$99` Team**](https://havsoul.gumroad.com/l/us-regulatory-sec-federal-register-pack) |
 
+### 2026 Zero-Dependency Technical Playbooks (`FAQPage` & Reference Guides)
+
+- [**CISA KEV 4-Tier SLA, CycloneDX SBOM & SOC 2 Playbook**](https://allengoldon.github.io/guides/cisa-kev-sbom-soc2-compliance-playbook.html) · [**`llms.txt` & 14-Bot GEO Agency Audit Guide**](https://allengoldon.github.io/guides/llms-txt-geo-ai-search-agency-audit-guide.html) · [**LLM API FinOps & Prompt Caching CFO Guide**](https://allengoldon.github.io/guides/llm-api-pricing-finops-prompt-caching-cfo-guide.html) · [**Germany XRechnung EN 16931 & Japan T-Number E-Invoice Guide**](https://allengoldon.github.io/guides/germany-xrechnung-en16931-japan-qualified-invoice-guide.html) · [**GitHub Actions SARIF 2.1.0 & Dockerfile PR Gate Guide**](https://allengoldon.github.io/guides/github-actions-sarif-openapi-dockerfile-pr-gate-guide.html)
+
 ### CI/CD & Browser Extension Spotlights
 
 - **GitHub Marketplace Action:** [**`allengoldon/devpulse-ai-ready-pr-gate@v1`**](https://github.com/marketplace/actions/devpulse-ai-ready-pr-gate) ([Source Repo](https://github.com/allengoldon/devpulse-ai-ready-pr-gate) · [Interactive Studio](https://allengoldon.github.io/mcp-github-action-pr-gate-studio/)) — Zero-dependency Python 3.9+ PR gate checking OpenAPI 3.x / Swagger 2.0 breaking changes, CSP & HTTP Security Headers (`A+`–`F`), AI Readiness (`llms.txt` & 14-bot `robots.txt`), and hardcoded secrets/SSRF risks.
